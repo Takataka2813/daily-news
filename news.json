@@ -1,13 +1,269 @@
 {
-  "updatedAt": "2026-11-29T17:14:43.821515+00:00",
+  "updatedAt": "2026-11-30T02:25:49.964977+00:00",
   "articles": [
     {
-      "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
-      "description": "Black Friday and Cyber Monday aren’t just a good time to save on a big-screen 4K TV; they’re a chance to spend less on what you watch on it. The four-day shopping holiday often brings steep streaming discounts, and this year is no exception, with some streamers offering more than 50 percent off. HBO",
-      "url": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
+      "title": "The Best Cyber Monday MacBook Deals Take Up to $300 Off",
+      "description": "Many of the best laptops in Apple’s MacBook lineup are on sale for Cyber Monday, including great discounts on the MacBook Air and MacBook Neo.",
+      "url": "https://www.wired.com/story/best-cyber-monday-macbook-deals-11-29-2026/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-11-30T02:13:05+00:00"
+    },
+    {
+      "title": "After Nearly 50 Years of Failed Attempts, Scientists Finally Create an Elusive Silicon Molecule",
+      "description": "After nearly half a century of speculation and failed attempts, scientists have achieved a breakthrough in silicon-based chemistry. Chemists have created a silicon-based version of one of organic chemistry’s most familiar molecular structures, solving a problem that has challenged researchers for ne",
+      "url": "https://scitechdaily.com/after-nearly-50-years-of-failed-attempts-scientists-finally-create-an-elusive-silicon-molecule/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-11-30T02:12:56+00:00"
+    },
+    {
+      "title": "Scientists Achieve at Room Temperature What Normally Takes 1,800°F",
+      "description": "It usually takes about 1,800°F to grow new crystals inside molybdenum. A tiny diamond tip did it at room temperature. In a study published in the Proceedings of the National Academy of Sciences, engineers at the University of Rochester and Israel’s Technion found that pressing a tiny diamond tip int",
+      "url": "https://scitechdaily.com/scientists-achieve-at-room-temperature-what-normally-takes-1800f/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-11-30T01:01:06+00:00"
+    },
+    {
+      "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
+      "description": "Save on AirPods, iPads, MacBooks, and tons of accessories for Cyber Monday.",
+      "url": "https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-11-30T00:58:10+00:00"
+    },
+    {
+      "title": "194 Best Last Minute Black Friday Deals (2026) to Shop Before They Disappear",
+      "description": "It's not too late to shop the best Black Friday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.",
+      "url": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-11-30T00:17:24+00:00"
+    },
+    {
+      "title": "Cancer-finding blood tests for patients with baffling disease",
+      "description": "The ctDNA blood test looks for tell-tale genetic material that can suggest where the cancer began.",
+      "url": "https://www.bbc.co.uk/news/articles/ck62pw71237wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "category": "Science",
+      "publishedAt": "2026-11-30T00:10:40+00:00"
+    },
+    {
+      "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+      "description": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-11-30T00:02:13+00:00"
+    },
+    {
+      "title": "What's a tax code? And why you should check yours",
+      "description": "Millions of people will receive their tax code digitally rather than through the post from February.",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-11-30T00:01:31+00:00"
+    },
+    {
+      "title": "'For my nation and my friends' - Musetti leads Italy to fourth straight Davis Cup",
+      "description": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-11-29T23:53:23+00:00"
+    },
+    {
+      "title": "NASA Watched a Giant Planet Slowly Disappear Over Seven Years",
+      "description": "For seven years, astronomers watched a giant planet cross in front of its star. When it stopped crossing, they realized another planet might be pulling it out of view. TOI-2535 b circles its star about 1,000 light-years away every 8.25 days, roughly a tenth of the time Mercury takes to orbit the Sun",
+      "url": "https://scitechdaily.com/nasa-watched-a-giant-planet-slowly-disappear-over-seven-years/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-11-29T23:50:04+00:00"
+    },
+    {
+      "title": "Has Scotland got another three-team title race on its hands?",
+      "description": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-11-29T23:16:23+00:00"
+    },
+    {
+      "title": "The best Cyber Monday deals you can already shop",
+      "description": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are ",
+      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
       "source": "The Verge",
       "category": "Technology",
-      "publishedAt": "2026-11-29T17:12:12+00:00"
+      "publishedAt": "2026-11-29T22:21:43+00:00"
+    },
+    {
+      "title": "Last Call for Black Friday iPad Deals (2026): Save Up to $100",
+      "description": "Many of Apple's best iPads are discounted for Black Friday, including $100 off on the latest iPad Mini.",
+      "url": "https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-11-29T21:44:34+00:00"
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "description": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, inclu",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-11-29T21:43:48+00:00"
+    },
+    {
+      "title": "Russell's bad luck continues as Ferrari suffer 'painful' end to season",
+      "description": "Fate, destiny - whatever you want to call it - intervened again for George Russell just when it looked like things might finally go this way at a grand prix.",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cwe85zdmgzjeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-11-29T21:39:57+00:00"
+    },
+    {
+      "title": "Pickleball’s Surging Popularity Raises Alarm Over Serious Eye Injuries",
+      "description": "As pickleball participation grows, fast-moving shots are raising concerns about eye protection and a lesser-known danger, as blunt eye injuries can eventually lead to glaucoma. A pickleball shot to the eye could leave a player with a much more serious problem than temporary pain or blurred vision. I",
+      "url": "https://scitechdaily.com/pickleballs-surging-popularity-raises-alarm-over-serious-eye-injuries/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-11-29T21:28:21+00:00"
+    },
+    {
+      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "description": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise [&#8230;]",
+      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-11-29T21:01:01+00:00"
+    },
+    {
+      "title": "Eating Late at Night Could Be Damaging Your Liver, Major Study Warns",
+      "description": "When you eat may matter more than previously thought. New research links late-night eating to an increased risk of liver disease. Eating late at night may be linked to more than weight gain and heart disease. A large study led by Oregon Health &#38; Science University (OHSU) found that people who at",
+      "url": "https://scitechdaily.com/eating-late-at-night-could-be-damaging-your-liver-major-study-warns/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-11-29T20:53:57+00:00"
+    },
+    {
+      "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+      "description": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-11-29T20:44:18+00:00"
+    },
+    {
+      "title": "Arsenal not at their best - but do they have realistic title rivals?",
+      "description": "BBC Sport looks at if there is still a title race following Arsenal's draw with Manchester City.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-11-29T20:30:23+00:00"
+    },
+    {
+      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+      "description": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn&#8",
+      "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-11-29T20:30:00+00:00"
+    },
+    {
+      "title": "Taking Fish Oil? Scientists Say the Form You Choose Could Make a Big Difference",
+      "description": "If you take fish oil, a small trial suggests the form you choose may influence how much of the omega-3 dose on the label reaches your bloodstream. The amount of omega-3 your body absorbs may depend on more than the dose listed on a supplement bottle. A clinical trial found that fish oil delivered in",
+      "url": "https://scitechdaily.com/taking-fish-oil-scientists-say-the-form-you-choose-could-make-a-big-difference/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-11-29T20:18:54+00:00"
+    },
+    {
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "description": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-11-29T20:02:26+00:00"
+    },
+    {
+      "title": "Arsenal and Man City play out controversy-filled draw",
+      "description": "Jurrien Timber grabs a late equaliser for Arsenal as they share the spoils with Man City in match featuring VAR involvement in several key decisions.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-11-29T20:00:10+00:00"
+    },
+    {
+      "title": "Maddison stars in Spurs victory over 10-man Sunderland",
+      "description": "James Maddison scores twice, including a goal directly from a corner, as Spurs defeat a struggling Sunderland were down to10 men for much of the game following Thomas Meunier's straight red card.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-11-29T20:00:07+00:00"
+    },
+    {
+      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
+      "description": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, [&#8230;]",
+      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-11-29T20:00:00+00:00"
+    },
+    {
+      "title": "The 8 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off",
+      "description": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Black Friday.",
+      "url": "https://www.wired.com/story/black-friday-laptop-deals-11-29-2026/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-11-29T19:58:15+00:00"
+    },
+    {
+      "title": "These are some of our favorite Cyber Monday deals under $100",
+      "description": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals we’ve seen. Below, we’ve rounded up a range of gre",
+      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-11-29T19:48:46+00:00"
+    },
+    {
+      "title": "France beat Springboks to win Nations Championship in all-time classic",
+      "description": "France beat South Africa in an all-time classic to claim the inaugural Nations Championship title at Twickenham.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-11-29T19:20:51+00:00"
+    },
+    {
+      "title": "I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)",
+      "description": "The best Black Friday tech deals offer deep discounts on all the gear we love, but they won't be here forever.",
+      "url": "https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-11-29T18:40:00+00:00"
+    },
+    {
+      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+      "description": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
+      "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-11-29T18:23:27+00:00"
+    },
+    {
+      "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
+      "description": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black Frid",
+      "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-11-29T17:53:06+00:00"
+    },
+    {
+      "title": "Without Marine Life, Atmospheric CO2 Could Surge by 65%",
+      "description": "New research warns that protecting the ocean and making it a more effective carbon sink are not necessarily the same thing. Without marine life transporting carbon into the deep ocean, atmospheric carbon dioxide levels in 2100 could be 35% to 65% higher than projected. A new policy brief presented a",
+      "url": "https://scitechdaily.com/without-marine-life-atmospheric-co2-could-surge-by-65/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-11-29T17:16:48+00:00"
     },
     {
       "title": "Robot Submarine Uncovers Unprecedented Volcanic Activity in Earth’s Deepest Ocean Trench",
@@ -18,7 +274,7 @@
       "publishedAt": "2026-11-29T16:41:47+00:00"
     },
     {
-      "title": "Cyber Monday Deals, Curated Live By Our Experts (2026)",
+      "title": "Cyber Monday Deals, Curated Live by Our Experts (2026)",
       "description": "Oh, you thought it was over? Cyber Monday sales are just getting started, and we’re here to share our best finds and hot takes.",
       "url": "https://www.wired.com/live/cyber-monday-live-2026/",
       "source": "Wired",
@@ -26,108 +282,12 @@
       "publishedAt": "2026-11-29T16:41:29+00:00"
     },
     {
-      "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
-      "description": "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. And good news. They’re down to $124.95 ($55 off) at Amazon, Best Buy, and Walmart for Black Friday / Cyber Monday, which matches their lowest price to date. You can read more of my thought",
-      "url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-11-29T16:30:00+00:00"
-    },
-    {
       "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
       "description": "For die-hard Amazon shoppers, the retailer’s Black Friday Week sale runs through Cyber Monday. Score discounts on our favorite (and tested) products through November 30.",
-      "url": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
+      "url": "https://www.wired.com/story/amazon-black-friday-deals-11-29-2026/",
       "source": "Wired",
       "category": "Technology",
       "publishedAt": "2026-11-29T16:12:57+00:00"
-    },
-    {
-      "title": "Iran reportedly used Starlink in war with US",
-      "description": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly \"enraged\" CEO Elon Musk, and SpaceX imposed strict identity-verification requirements to try to re",
-      "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-11-29T16:07:29+00:00"
-    },
-    {
-      "title": "Scientists Discover How Tiny Tremors May Trigger Earthquakes Thousands of Miles Away",
-      "description": "Even tiny stresses from passing earthquake waves may gradually weaken distant faults by increasing fluid pressure inside the crushed rock lining them, researchers&#8217; simulations suggest. Earthquake waves can trigger seismic activity thousands of kilometers away, sometimes long after the shaking ",
-      "url": "https://scitechdaily.com/scientists-discover-how-tiny-tremors-may-trigger-earthquakes-thousands-of-miles-away/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-11-29T16:06:49+00:00"
-    },
-    {
-      "title": "How fast-moving Crocombe slowed it down to seal series win",
-      "description": "Henry Crocombe is living a year on fast-forward and by helping England seal a series win over Australia he showed he can take another day in his stride.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq70212p6rxeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-11-29T15:45:13+00:00"
-    },
-    {
-      "title": "Dewsbury-Hall is Everton's jewel - but will he ever play for England?",
-      "description": "Kiernan Dewsbury-Hall was Everton's shining light again but will make an appearance for England?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2r22dpg1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-11-29T15:43:50+00:00"
-    },
-    {
-      "title": "Insipid Scotland mauled by Argentina in Nations Championship closer",
-      "description": "Gregor Townsend's side are well beaten at Twickenham as Scotland slump to dismal defeat inflicted by Argentina.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw4gn5n5jk11o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-11-29T15:27:23+00:00"
-    },
-    {
-      "title": "The best Cyber Monday deals you can already shop",
-      "description": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are ",
-      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-11-29T15:14:23+00:00"
-    },
-    {
-      "title": "'100% sure there was contact' - Bellingham denies diving",
-      "description": "Jude Bellingham denies diving after he was sent off during Real Madrid's 2-1 defeat by Alaves in La Liga on Saturday.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-11-29T15:11:52+00:00"
-    },
-    {
-      "title": "Police at Man Utd training ground over fan protest",
-      "description": "Police say the protest at Manchester United's Carrington training ground passed peacefully.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-11-29T14:59:24+00:00"
-    },
-    {
-      "title": "The best Cyber Monday deals on our favorite smart home gear",
-      "description": "If you were in too much of a post-turkey haze to snap up some of the best smart home deals this weekend, I have good news: most of them are still going through Cyber Monday. Smart home is one of the best categories to shop around Black Friday/Cyber Monday, as this is traditionally when robot [&#8230",
-      "url": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-11-29T14:50:36+00:00"
-    },
-    {
-      "title": "I Found the Best Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max",
-      "description": "Streaming apps are offering their biggest subscription deals of the year. Here’s how to take advantage.",
-      "url": "https://www.wired.com/story/black-friday-streaming-deals-11-29-2026/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-11-29T14:47:40+00:00"
-    },
-    {
-      "title": "Why solo dining is a rising self-care trend",
-      "description": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-11-29T14:37:52+00:00"
     },
     {
       "title": "Why solo dining is a rising self-care trend",
@@ -136,102 +296,6 @@
       "source": "BBC Health",
       "category": "Science",
       "publishedAt": "2026-11-29T14:37:52+00:00"
-    },
-    {
-      "title": "Best Black Friday Deals 2026: Deep Discounts on Our Editors’ Favs",
-      "description": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
-      "url": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-11-29T14:16:10+00:00"
-    },
-    {
-      "title": "The tech blogger’s portable espresso grinder of choice is on sale",
-      "description": "After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shipping a whole espresso machine to my hotel in Vegas for CES until I came to my senses and found something more practical: travel espresso gear. At the ",
-      "url": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-11-29T14:15:00+00:00"
-    },
-    {
-      "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
-      "description": "I don't like Instagram. I haven't used my main account in years, and my friends know to text me their cute pet photos directly so I'll actually see them. I watch the Reels they send me using a side account I made in 2021 to post pictures of my Animal Crossing: New Horizons island. But [&#8230;]",
-      "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-11-29T14:00:00+00:00"
-    },
-    {
-      "title": "Who had a game to forget? - player ratings for Everton v Liverpool",
-      "description": "How Everton and Liverpool's players rated in their Premier League match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv62pzkpdklgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-11-29T13:53:50+00:00"
-    },
-    {
-      "title": "I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off",
-      "description": "If you're due for an upgrade, you need to check out these tempting Black Friday phone deals.",
-      "url": "https://www.wired.com/story/best-black-friday-phone-deals-11-29-26/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-11-29T13:15:04+00:00"
-    },
-    {
-      "title": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
-      "description": "Bag some gifts for your kids or unleash your inner child with the best Black Friday toy deals on Lego, STEM toys, and board games.",
-      "url": "https://www.wired.com/story/best-black-friday-toy-deals-11-29-26/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-11-29T13:10:28+00:00"
-    },
-    {
-      "title": "The AO3 outage that threw the fanfic world into chaos",
-      "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Everything seems to be breaking lately - Mi",
-      "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-11-29T13:00:00+00:00"
-    },
-    {
-      "title": "Harvard Scientists Develop Incredibly Thin Lenses That Could Transform the Future of Optics",
-      "description": "Researchers are developing ultra-thin lenses that could transform how future devices capture and control light. Flat, lightweight lenses are already replacing plastic lenses in smartphone depth-sensing systems. Known as metalenses, they belong to a class of ultra-thin optical devices called metasurf",
-      "url": "https://scitechdaily.com/harvard-scientists-develop-incredibly-thin-lenses-that-could-transform-the-future-of-optics/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-11-29T12:58:01+00:00"
-    },
-    {
-      "title": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories",
-      "description": "Get your game on for less with these Black Friday deals on official Nintendo Switch 2 bundles and games.",
-      "url": "https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-29-2026/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-11-29T12:57:08+00:00"
-    },
-    {
-      "title": "Apple Black Friday Deals (2026): AirPods, iPads, MacBooks, and More",
-      "description": "Save on AirPods, iPads, MacBooks, and tons of accessories for Black Friday.",
-      "url": "https://www.wired.com/story/black-friday-apple-deals-11-27-2026/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-11-29T12:25:08+00:00"
-    },
-    {
-      "title": "Scientists Create Remarkable New Material That Gets Stronger the More You Use It",
-      "description": "A collagen-inspired polymer could make future medical devices stronger without sacrificing flexibility. Most materials become weaker the more they are used. A new polymer developed at Washington University in St. Louis could turn that expectation on its head. Repeated bending and stretching actually",
-      "url": "https://scitechdaily.com/scientists-create-remarkable-new-material-that-gets-stronger-the-more-you-use-it/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-11-29T12:23:08+00:00"
-    },
-    {
-      "title": "Even With Your Phone Turned Off, WiFi Can Still Identify You With Near-Perfect Accuracy",
-      "description": "Ordinary WiFi networks could become powerful tools for invisible surveillance, capable of identifying people with remarkable accuracy even when they aren&#8217;t carrying a phone or any other electronic device. Walking past a café with an active WiFi network could be enough for someone to recognize ",
-      "url": "https://scitechdaily.com/even-with-your-phone-turned-off-wifi-can-still-identify-you-with-near-perfect-accuracy/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-11-29T11:48:14+00:00"
     },
     {
       "title": "Who will reap the riches of the AI Gilded Age?",
@@ -248,46 +312,6 @@
       "source": "BBC Business",
       "category": "Business",
       "publishedAt": "2026-11-29T08:54:20+00:00"
-    },
-    {
-      "title": "Humbling defeat will help England's continued progress",
-      "description": "In his latest BBC Sport column, World Cup winner Matt Dawson reflects on England's Nations Championship campaign, after they finished with a defeat by New Zealand.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqx2wjpxj3gpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-11-29T08:46:35+00:00"
-    },
-    {
-      "title": "A Single Protein May Hold the Key to Reducing Alzheimer’s-Related Nerve Damage",
-      "description": "Removing a single protein reduced nerve damage in mice with an Alzheimer’s-like disease, offering a potential new direction for treating a disease that remains difficult to manage. In the brains of people with Alzheimer’s disease, a protein called beta-amyloid accumulates in clumps known as plaques.",
-      "url": "https://scitechdaily.com/a-single-protein-may-hold-the-key-to-reducing-alzheimers-related-nerve-damage/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-11-29T03:10:22+00:00"
-    },
-    {
-      "title": "Popular Teenage Snacks Linked to 32% Higher Risk of Chronic Bowel Disease Later in Life",
-      "description": "A long-term study links salty snacks during adolescence to a higher risk of chronic bowel disease, suggesting that opportunities for prevention may begin earlier in life. Cases of inflammatory bowel disease (IBD) are rising around the world alongside the growing adoption of Western-style diets and l",
-      "url": "https://scitechdaily.com/popular-teenage-snacks-linked-to-32-higher-risk-of-chronic-bowel-disease-later-in-life/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-11-29T01:59:19+00:00"
-    },
-    {
-      "title": "After Brain Surgery, a Man Started Seeing His Cat’s Eyes on Human Faces",
-      "description": "Since brain surgery, Karl sometimes looks at his cat and sees a person’s eyes looking back. Karl, a 28-year-old man in the northeastern United States, often starts his day by looking at his gray tabby, “Luna.” On some days, Luna’s stripes, enlarged pupils, and almond-shaped eye sockets later appear ",
-      "url": "https://scitechdaily.com/after-brain-surgery-a-man-started-seeing-his-cats-eyes-on-human-faces/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-11-29T00:48:11+00:00"
-    },
-    {
-      "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
-      "description": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-11-28T19:36:59+00:00"
     },
     {
       "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
@@ -312,14 +336,6 @@
       "source": "The Guardian",
       "category": "Business",
       "publishedAt": "2026-11-28T05:00:30+00:00"
-    },
-    {
-      "title": "Should I get a flu vaccine now?",
-      "description": "Amid a surge in influenza, health officials are urging people to get a vaccine - but what if you're young and healthy?",
-      "url": "https://www.bbc.co.uk/news/articles/cq8e018jyjngo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Health",
-      "category": "Science",
-      "publishedAt": "2026-11-28T01:03:11+00:00"
     }
   ]
 }
