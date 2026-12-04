@@ -1,6 +1,326 @@
 {
-  "updatedAt": "2026-12-03T20:51:10.021689+00:00",
+  "updatedAt": "2026-12-04T10:30:23.685422+00:00",
   "articles": [
+    {
+      "title": "Upgrade to UK growth outlook but inflation risks remain",
+      "description": "The OECD says higher energy costs and weather volatility could undermine growth next year.",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-04T10:18:39+00:00"
+    },
+    {
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "description": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-04T10:09:32+00:00"
+    },
+    {
+      "title": "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It",
+      "description": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour.",
+      "url": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-04T10:00:00+00:00"
+    },
+    {
+      "title": "ECB could block players from Afghanistan league",
+      "description": "Some English players could be denied permission to play in the controversial Afghanistan Premier League despite the competition being ratified by the International Cricket Council.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c9vg2d627gn6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-04T09:58:59+00:00"
+    },
+    {
+      "title": "The 'secret weapon' helping British athletes prepare for LA 2028",
+      "description": "Cardiff Metropolitan University installs the world's first smart track to help athletes train faster.",
+      "url": "https://www.bbc.co.uk/sport/olympics/articles/cmglr0pz7nglo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-04T08:37:32+00:00"
+    },
+    {
+      "title": "Your go-to hangover foods could be making you feel worse - try these swaps instead",
+      "description": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night",
+      "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "category": "Science",
+      "publishedAt": "2026-12-04T08:02:54+00:00"
+    },
+    {
+      "title": "Olympic cycling gold medallist Barker retires after crash",
+      "description": "Elinor Barker says she was left with no choice but to step away from cycling as she continues to recover from a crash while training in the summer.",
+      "url": "https://www.bbc.co.uk/sport/olympics/articles/cq2d970k769po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-04T08:00:56+00:00"
+    },
+    {
+      "title": "The Chilean 'wonderkid' at the heart of Wimborne's record FA Cup run",
+      "description": "How has a teenage South American attacking talent, who has trained with Chile's national team, ended up playing in the seventh tier of English football?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw62pz5pnrdno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-04T07:47:08+00:00"
+    },
+    {
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-04T07:16:32+00:00"
+    },
+    {
+      "title": "The quickest FA Cup goal that will never be watched again",
+      "description": "Gareth Morris holds a special place in FA Cup folklore after scoring what is believed to be the quickest goal ever scored in the competition.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-04T06:35:58+00:00"
+    },
+    {
+      "title": "Who are the winners and losers from the Scottish Budget?",
+      "description": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
+      "url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-04T06:26:00+00:00"
+    },
+    {
+      "title": "Disney Plus Discount Codes: 52% Off December 2026",
+      "description": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
+      "url": "https://www.wired.com/story/disney-plus-discounts/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-04T06:00:00+00:00"
+    },
+    {
+      "title": "Surfshark Promo Codes: 87% Off | December 2026",
+      "description": "Save up to 87% with a Surfshark coupon code, 3 months of VPN free today, and more from WIRED.",
+      "url": "https://www.wired.com/story/surfshark-coupon/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-04T06:00:00+00:00"
+    },
+    {
+      "title": "Hoka Coupon Codes: 30% Off in December 2026",
+      "description": "Unlock free expedited shipping or 10% off with today’s Hoka discount codes, plus save up to 30% with the best discounts for December 2026.",
+      "url": "https://www.wired.com/story/hoka-coupon-code/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-04T06:00:00+00:00"
+    },
+    {
+      "title": "Lenovo Coupon Codes: 15% Off in December 2026",
+      "description": "Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.",
+      "url": "https://www.wired.com/story/lenovo-coupon-code/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-04T06:00:00+00:00"
+    },
+    {
+      "title": "30% Off Canon Promo Codes | December 2026",
+      "description": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
+      "url": "https://www.wired.com/story/canon-promo-code/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-04T06:00:00+00:00"
+    },
+    {
+      "title": "Verizon Promo Codes: $200 Verizon Gift Cards | December 2026",
+      "description": "Ready for an upgrade? Apply our latest promotional codes today and choose a select service plan to score a discount with Verizon.",
+      "url": "https://www.wired.com/story/verizon-promo-code/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-04T06:00:00+00:00"
+    },
+    {
+      "title": "Adidas Promo Code | 60% Off | December 2026",
+      "description": "Save 15% or 30% with Adidas promo codes, plus explore Adidas deals for 40% off trendy sneakers.",
+      "url": "https://www.wired.com/story/adidas-promo-code/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-04T06:00:00+00:00"
+    },
+    {
+      "title": "Number of billionaires hits record high, banking giant says",
+      "description": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-04T01:51:56+00:00"
+    },
+    {
+      "title": "Quantum Discovery Could Transform How We Manipulate Light",
+      "description": "Researchers have discovered that adding electric charges to carbon nanotubes preserves a remarkable optical property. Scientists have discovered a way to electrically control how carbon nanotubes interact with light, potentially opening new avenues for optical sensors, light amplifiers, and other ad",
+      "url": "https://scitechdaily.com/quantum-discovery-could-transform-how-we-manipulate-light/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-04T01:46:22+00:00"
+    },
+    {
+      "title": "James Webb Discovers the Most Distant “Little Red Dot” Ever Seen",
+      "description": "By combining two instruments aboard the James Webb Space Telescope, astronomers have uncovered a potential clue to the origins of the universe&#8217;s earliest giant black holes. The universe was only about 400 to 500 million years old when a tiny, unusually red object called CW-LRD-z10 may already ",
+      "url": "https://scitechdaily.com/james-webb-discovers-the-most-distant-little-red-dot-ever-seen/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-04T00:35:24+00:00"
+    },
+    {
+      "title": "Why people see totally different social media comments",
+      "description": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-04T00:14:54+00:00"
+    },
+    {
+      "title": "From spending limits to wacky gifts: What makes a good Secret Santa present?",
+      "description": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+      "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-04T00:09:49+00:00"
+    },
+    {
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "description": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the",
+      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-04T00:06:25+00:00"
+    },
+    {
+      "title": "Scientists Uncover New Clues to a Mysterious Planet Hiding at the Edge of Our Solar System",
+      "description": "A search for a hidden planet helped lead to Pluto’s discovery. Now a new candidate could explain why some icy objects at the Solar System&#8217;s edge follow such unusual paths. A planet with up to twice the mass of Earth may be orbiting far beyond Neptune, where its gravity could help explain some ",
+      "url": "https://scitechdaily.com/scientists-uncover-new-clues-to-a-mysterious-planet-hiding-at-the-edge-of-our-solar-system/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-03T23:24:21+00:00"
+    },
+    {
+      "title": "Silicon Valley, is this your king?",
+      "description": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Ba",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-03T23:15:00+00:00"
+    },
+    {
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "description": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's mo",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-03T22:59:14+00:00"
+    },
+    {
+      "title": "Who is talking rubbish? Sutton's predictions v Count Binface",
+      "description": "BBC Sport football expert Chris Sutton takes on intergalactic space warrior Count Binface, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-03T22:53:08+00:00"
+    },
+    {
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-03T22:51:27+00:00"
+    },
+    {
+      "title": "Missing the Maddison X-factor - De Zerbi struggles for Spurs fix",
+      "description": "Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed his formation. Unfortunately for him, the man he really needed was in the stands.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-03T22:46:44+00:00"
+    },
+    {
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "description": "Preparing for quantum-safe encryption means securing today's systems.",
+      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-03T22:46:16+00:00"
+    },
+    {
+      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+      "description": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+      "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-03T22:27:30+00:00"
+    },
+    {
+      "title": "Liverpool opener included mistake, Pro Ref tells Sunderland",
+      "description": "Sunderland say Pro Ref has admitted there was a \"mistake\" in the build-up to Liverpool's opening goal in the Black Cats' 2-1 defeat at Anfield.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-03T22:13:20+00:00"
+    },
+    {
+      "title": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
+      "description": "Lawmakers argue that Nvidia CEO lied and endangered US national security in affair with alleged Chinese spyThe Nvidia CEO Jensen Huang was accused of having “sold out” his country as he testified before the Senate after becoming embroiled in what US intelligence believes to be an international espio",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+      "source": "The Guardian",
+      "category": "Business",
+      "publishedAt": "2026-12-03T21:54:11+00:00"
+    },
+    {
+      "title": "A Dental Compound Could Hold the Key to Healing Chronic Wounds",
+      "description": "Laboratory experiments suggest that a dental compound could help the body overcome stubborn infections by strengthening the natural defenses needed for wounds to heal. A compound used by dentists to clean cavities before placing fillings could eventually help people with wounds that refuse to heal. ",
+      "url": "https://scitechdaily.com/a-dental-compound-could-hold-the-key-to-healing-chronic-wounds/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-03T21:47:35+00:00"
+    },
+    {
+      "title": "9 big moments from Jensen Huang’s hearing",
+      "description": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvid",
+      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-03T21:47:18+00:00"
+    },
+    {
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "description": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-03T21:38:30+00:00"
+    },
+    {
+      "title": "Congress to Jensen: Seriously?",
+      "description": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the",
+      "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-03T21:36:56+00:00"
+    },
+    {
+      "title": "Twitch’s new CEO says gaming prepared him to become an executive",
+      "description": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down. Gillett, who in 2019 published a blog post titled \"How Gaming Prepared Me for th",
+      "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-03T21:33:10+00:00"
+    },
+    {
+      "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+      "description": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down from the single-unit price of $199.99 — the prospect of equipping [&#8230;]",
+      "url": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-03T21:28:07+00:00"
+    },
     {
       "title": "Two intact royal tombs discovered in Guatemalan jungle",
       "description": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
@@ -24,14 +344,6 @@
       "source": "Ars Technica",
       "category": "Technology",
       "publishedAt": "2026-12-03T20:22:32+00:00"
-    },
-    {
-      "title": "Sony is selling preorders for refurbished PS5s — this is where we’re at",
-      "description": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the price, but an opportunity to get one while also saving some money? I must [&#8230;",
-      "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-03T20:13:23+00:00"
     },
     {
       "title": "Why Are Some Young People Developing Blood Cancer? Scientists Find a Genetic Clue",
@@ -74,126 +386,6 @@
       "publishedAt": "2026-12-03T19:28:02+00:00"
     },
     {
-      "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
-      "description": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-03T19:17:46+00:00"
-    },
-    {
-      "title": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
-      "description": "Lawmakers argue that Nvidia CEO lied and endangered US national security in affair with alleged Chinese spyJensen Huang testimony – liveThe Nvidia CEO Jensen Huang was accused of having “sold out” his country as he testified before the Senate after becoming embroiled in what US intelligence believes",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
-      "source": "The Guardian",
-      "category": "Business",
-      "publishedAt": "2026-12-03T19:17:30+00:00"
-    },
-    {
-      "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
-      "description": "Don’t panic. But if you work in tech, you’ll need to accelerate the transition to post-quantum—or rather, “post-AI”—encryption.",
-      "url": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-03T19:07:46+00:00"
-    },
-    {
-      "title": "A bad month for VAR - but has it actually got worse?",
-      "description": "It has been a month of VAR controversy in the Premier League, topped by the Viktor Gyokeres saga. Is it getting worse?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cklyew1d45xjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-03T19:02:55+00:00"
-    },
-    {
-      "title": "China seeks to regulate relationships between humans and robots",
-      "description": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-03T18:53:03+00:00"
-    },
-    {
-      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-      "description": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one available at full price, if at all. However, [&#",
-      "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-03T18:42:42+00:00"
-    },
-    {
-      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-      "description": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-03T18:39:06+00:00"
-    },
-    {
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "description": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo",
-      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-03T18:00:00+00:00"
-    },
-    {
-      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-      "description": "The government says it supports the decision by Neso's board that fresh leadership was needed",
-      "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-03T17:49:22+00:00"
-    },
-    {
-      "title": "The World Just Had Its Hottest Month on Record. That’s Not Even the Bad News",
-      "description": "You just lived through the first month 2 degrees Celsius warmer than preindustrial times. But what’s more concerning is the extreme warming of the past few years.",
-      "url": "https://www.wired.com/story/november-2026-hottest-month-on-record-yikes/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-03T17:43:34+00:00"
-    },
-    {
-      "title": "My AI shopping agent failed me on Black Friday",
-      "description": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autono",
-      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-03T17:42:52+00:00"
-    },
-    {
-      "title": "LinkedIn still has a ton of AI posts",
-      "description": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, c",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-03T17:30:05+00:00"
-    },
-    {
-      "title": "Aura’s best digital photo frame is cheaper than ever ahead of the holidays",
-      "description": "If you and your siblings are struggling to figure out what to get mom or dad for the holidays, the Aura Carver is a gift you can all help make special. The 10.1-inch digital photo frame lets multiple people remotely upload photos and videos, and right now, you can pick up the white model for [&#8230",
-      "url": "https://www.theverge.com/gadgets/1049415/aura-carver-digital-photo-frame-deal-sale",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-03T17:30:00+00:00"
-    },
-    {
-      "title": "Trump wins to set up O'Sullivan quarter-final",
-      "description": "Former world number one Judd Trump defeats Joe O'Connor to set up an enticing UK Championship quarter-final against eight-time winner Ronnie O'Sullivan.",
-      "url": "https://www.bbc.co.uk/sport/snooker/articles/cx5y1264lg4do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-03T17:21:05+00:00"
-    },
-    {
-      "title": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans",
-      "description": "Activision is revealing the new studio that will create the next flagship installment in the Halo franchise. Methodical Games is now joining Activision as a dedicated Halo studio, after originally being founded in 2022 to build multiplayer action-adventure games. \"From the beginning, our commitment ",
-      "url": "https://www.theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-03T17:05:00+00:00"
-    },
-    {
       "title": "Can Machines Have Free Will? A Neuroscientist Thinks We Can Find Out",
       "description": "As AI takes on more independent tasks, a neuroscientist argues that the roots of human free will could help determine who is responsible when machines go wrong. The idea of artificial intelligence developing a will of its own sounds like science fiction. Yet as machines become capable of acting with",
       "url": "https://scitechdaily.com/can-machines-have-free-will-a-neuroscientist-thinks-we-can-find-out/",
@@ -210,134 +402,6 @@
       "publishedAt": "2026-12-03T16:03:05+00:00"
     },
     {
-      "title": "I can do better when racing Leclerc, says Hamilton",
-      "description": "Lewis Hamilton says he \"can do better\" in terms of avoiding on-track conflict with Ferrari team-mate Charles Leclerc.",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-03T15:48:27+00:00"
-    },
-    {
-      "title": "50,000-Year-Old Bones Challenge Long-Held Beliefs About Ancient Human Diets",
-      "description": "What ancient hunters in Australia left uneaten suggests they could afford to be selective, challenging how archaeologists worldwide understand prehistoric diets. For decades, archaeologists have assumed that ancient humans turned to a wider variety of foods when their preferred prey became scarce. H",
-      "url": "https://scitechdaily.com/50000-year-old-bones-challenge-long-held-beliefs-about-ancient-human-diets/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-03T15:28:14+00:00"
-    },
-    {
-      "title": "Ford issues massive recall after exhaust leaks kill two",
-      "description": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
-      "url": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-03T15:00:02+00:00"
-    },
-    {
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "description": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-03T14:55:41+00:00"
-    },
-    {
-      "title": "£65 for seven matches - Women's World Cup praised for not pricing out fans",
-      "description": "With tickets working out at under £10 per game, Fifa's ticket pricing for next year's Women's World Cup in Brazil is receiving plaudits.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmx29pk5nplvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-03T14:24:16+00:00"
-    },
-    {
-      "title": "Motorola Signature 27 Review: Daring and Decadent",
-      "description": "Motorola’s first top-spec candybar flagship in years is impressive but expensive.",
-      "url": "https://www.wired.com/review/motorola-signature-27/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-03T14:00:00+00:00"
-    },
-    {
-      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-      "description": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
-      "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-03T14:00:00+00:00"
-    },
-    {
-      "title": "Farts Are Taking Over the Internet",
-      "description": "Data from adult website Clips4Sale shows fart fetish content has been soaring in popularity—and censorship is partly to blame.",
-      "url": "https://www.wired.com/story/farts-are-taking-over-the-internet/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-03T14:00:00+00:00"
-    },
-    {
-      "title": "How Genk goalkeepers became envy of Europe",
-      "description": "Europe's top clubs all want to know how Genk have become so prolific in producing impressive young goalkeepers.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwr7gl1p8zvyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-03T13:16:31+00:00"
-    },
-    {
-      "title": "Helix Mattress Cyber Monday Sale (2026): Save on Midnight Luxe",
-      "description": "Our number-one-ranked mattress, the Helix Sleep Midnight Luxe Hybrid Mattress, is 25 percent off right now.",
-      "url": "https://www.wired.com/story/helix-cyber-monday-sale-12-3-2026/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-03T12:30:00+00:00"
-    },
-    {
-      "title": "America’s Black-White Death Gap Has Shrunk Dramatically Over the Past 30 Years",
-      "description": "Cancer once accounted for more of the death-rate gap between Black and White men than any other cause, but it now ranks sixth, while HIV has fallen to tenth. A decades-long gap in death rates between Black and White Americans has narrowed dramatically, marking a major public health achievement and o",
-      "url": "https://scitechdaily.com/americas-black-white-death-gap-has-shrunk-dramatically-over-the-past-30-years/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-03T12:23:45+00:00"
-    },
-    {
-      "title": "One-quarter of players say Tests most important format",
-      "description": "Only 26% professional cricketers around the world picked Test cricket as the most important format in a new survey by the global players union.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cklyew4z8w31o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-03T12:03:04+00:00"
-    },
-    {
-      "title": "Peloton Tread+ Vision Review: Is It Worth It?",
-      "description": "After more than 30 years of running, I thought I knew my pace. Three weeks on Peloton’s highest-tier treadmill made me rethink everything.",
-      "url": "https://www.wired.com/review/review-peloton-tread-plus-vision/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-03T12:02:00+00:00"
-    },
-    {
-      "title": "Asus ROG Xbox Ally X20 Anniversary Bundle Review: Gaming Handheld Luxury",
-      "description": "Asus celebrates ROG’s 20th anniversary by improving on its Xbox gaming handheld collab—for a steep price.",
-      "url": "https://www.wired.com/review/asus-rog-xbox-ally-x20-anniversary-bundle/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-03T12:00:00+00:00"
-    },
-    {
-      "title": "Alzheimer’s Experiment in Space Reveals Hidden Complexities of the Disease",
-      "description": "Alzheimer&#8217;s affects more than 55 million people worldwide, yet scientists still struggle to study its earliest changes. Brain models sent into space may help explain why the disease varies. A 40-day trip to the International Space Station produced different biological changes in tiny models of",
-      "url": "https://scitechdaily.com/alzheimers-experiment-in-space-reveals-hidden-complexities-of-the-disease/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-03T11:48:45+00:00"
-    },
-    {
-      "title": "Bielle-Biarrey to miss Six Nations after leg break",
-      "description": "France's superstar wing Louis Bielle-Biarrey sustained the leg injury in the Nations Championship final win over South Africa.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3174zeprqr4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-03T11:35:45+00:00"
-    },
-    {
       "title": "Got the winter itch? Here's why - and how to treat it",
       "description": "Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to ease the symptoms.",
       "url": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss",
@@ -346,68 +410,12 @@
       "publishedAt": "2026-12-03T11:22:38+00:00"
     },
     {
-      "title": "Hidden Heart Disease May Leave Warning Signs in Your Neck and Legs",
-      "description": "Cholesterol buildup in the neck and legs may hold clues to the severity of hidden disease in the arteries that supply the heart. Cholesterol can accumulate in the arteries for years without causing noticeable symptoms, leaving people unaware of a disease that can eventually lead to a heart attack or",
-      "url": "https://scitechdaily.com/hidden-heart-disease-may-leave-warning-signs-in-your-neck-and-legs/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-03T11:13:21+00:00"
-    },
-    {
       "title": "Early flu surge sees record number of patients in hospital for this time of year",
       "description": "Flu season has started earlier this year, with 3,800 flu patients taking up a hospital bed every night of last week in England.",
       "url": "https://www.bbc.co.uk/news/articles/cqj3kv0ym4jgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Health",
       "category": "Science",
       "publishedAt": "2026-12-03T10:39:32+00:00"
-    },
-    {
-      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-      "description": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
-      "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-03T10:18:30+00:00"
-    },
-    {
-      "title": "Heavyweight great Louis given posthumous pardon by Trump",
-      "description": "President Donald Trump issues a \"full and complete\" posthumous pardon to American heavyweight legend Joe Louis for tax issues.",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-03T07:57:17+00:00"
-    },
-    {
-      "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-      "description": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
-      "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-03T07:12:58+00:00"
-    },
-    {
-      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-      "description": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
-      "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-03T00:31:07+00:00"
-    },
-    {
-      "title": "'It used to be against my morals': The young defence entrepreneurs",
-      "description": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-03T00:08:05+00:00"
-    },
-    {
-      "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
-      "description": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
-      "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-03T00:01:33+00:00"
     },
     {
       "title": "Flock lays off hundreds after nationwide backlash to AI-powered surveillance cameras",
@@ -440,38 +448,6 @@
       "source": "The Guardian",
       "category": "Business",
       "publishedAt": "2026-12-02T12:00:30+00:00"
-    },
-    {
-      "title": "Children prioritised for new hearts after NHS transplant policy criticised",
-      "description": "Until now, when a heart became available from a donor aged 16 or older, children were placed behind adults in the queue.",
-      "url": "https://www.bbc.co.uk/news/articles/cmz9d3nxjz57o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Health",
-      "category": "Science",
-      "publishedAt": "2026-12-02T06:02:03+00:00"
-    },
-    {
-      "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
-      "description": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chipsA top Republican lawmaker accused Nvidia chief executive Jensen Huang of “wilful blindness” to national security concerns, after the CEO of Nvidia appeared before two congressional committees i",
-      "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
-      "source": "The Guardian",
-      "category": "Business",
-      "publishedAt": "2026-12-02T04:13:24+00:00"
-    },
-    {
-      "title": "Thousands of one-year-olds invited for flu vaccine across England",
-      "description": "Some one-year-olds are being offered the nasal flu vaccine this winter to see if it could be offered to all young toddlers across the UK.",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Health",
-      "category": "Science",
-      "publishedAt": "2026-12-02T01:24:37+00:00"
-    },
-    {
-      "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
-      "description": "‘Oracle of Omaha’ led Berkshire Hathaway for more than 60 years and made investing in firms accessiblePaying cash and ‘swimming naked’: Warren Buffett’s words of wisdomGo long and don’t bet your house: Warren Buffett’s best investment tipsWarren Buffett, the famed billionaire investor and philanthro",
-      "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
-      "source": "The Guardian",
-      "category": "Business",
-      "publishedAt": "2026-12-02T00:06:02+00:00"
     }
   ]
 }
