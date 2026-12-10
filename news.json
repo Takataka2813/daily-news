@@ -1,13 +1,61 @@
 {
-  "updatedAt": "2026-12-09T23:44:24.117263+00:00",
+  "updatedAt": "2026-12-10T09:11:18.640870+00:00",
   "articles": [
     {
-      "title": "This 12-Cent Butterfly-Inspired Device Detects Viral Proteins With Stunning Sensitivity",
-      "description": "A hidden feature of butterfly feeding may hold the key to more sensitive detection of airborne viruses and environmental pollutants. A tiny device inspired by the way butterflies drink could make detecting airborne viruses, pesticides, and other pollutants far simpler and more affordable. The coin-s",
-      "url": "https://scitechdaily.com/this-12-cent-butterfly-inspired-device-detects-viral-proteins-with-stunning-sensitivity/",
-      "source": "SciTechDaily",
+      "title": "Every pregnant woman in England to have named midwifery team in maternity overhaul",
+      "description": "The £70m investment in maternity care follows a series of scandals that led to hundreds of families suffering avoidable deaths and injuries.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
       "category": "Science",
-      "publishedAt": "2026-12-09T23:34:50+00:00"
+      "publishedAt": "2026-12-10T08:51:46+00:00"
+    },
+    {
+      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+      "description": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-10T08:18:07+00:00"
+    },
+    {
+      "title": "Former BBC rugby union correspondent Robertson dies",
+      "description": "Ian Robertson, who spent more than 40 years behind the microphone calling rugby union's biggest moments for BBC Sport, has died.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3ewvprq5k5ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-10T08:15:27+00:00"
+    },
+    {
+      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "description": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-10T08:00:00+00:00"
+    },
+    {
+      "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+      "description": "The vulnerabilities exposed highly sensitive data of millions of travelers, including government officials, top executives, and celebrities—and in some cases could have allowed attackers to alter information.",
+      "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-10T08:00:00+00:00"
+    },
+    {
+      "title": "Taylor honoured with Lifetime Achievement award",
+      "description": "Former boxer Katie Taylor will be honoured with the Lifetime Achievement award at BBC Sports Personality of the Year 2026.",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cjvg205dn5e2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-10T07:30:49+00:00"
+    },
+    {
+      "title": "Indian state races to fight spread of deadly Nipah virus",
+      "description": "At least five people have died from the virus and nearly 700 have been quarantined in Telangana state.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "category": "Science",
+      "publishedAt": "2026-12-10T07:08:53+00:00"
     },
     {
       "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
@@ -15,7 +63,135 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "category": "Sports",
-      "publishedAt": "2026-12-09T23:24:53+00:00"
+      "publishedAt": "2026-12-10T07:01:05+00:00"
+    },
+    {
+      "title": "'I want to be Self, not Littler' - meet darts' new teenage prodigy",
+      "description": "Teenage sensation Archie Self is preparing for his World Darts Championship debut and - despite comparisons with Luke Littler - is determined to forge his own path.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c9e85p3g06e2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-10T06:10:49+00:00"
+    },
+    {
+      "title": "Sam's Club Promo Codes and Membership Deals for December 2026",
+      "description": "Save on bulk groceries, household essentials, and electronics with a verified Sam's Club promo code or membership discount.",
+      "url": "https://www.wired.com/story/sams-club-coupon/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-10T06:00:00+00:00"
+    },
+    {
+      "title": "Naturepedic Promo Codes: Get 20% Off Plus Free Pillows",
+      "description": "Shop the Naturepedic sale this December 2026.",
+      "url": "https://www.wired.com/story/naturepedic-promo-code/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-10T06:00:00+00:00"
+    },
+    {
+      "title": "Lovehoney Coupon Offers: 70% Off",
+      "description": "Save on Lovehoney, including bestselling toys, lingerie, and popular gift sets for date nights, self-care, and couples’ play.",
+      "url": "https://www.wired.com/story/lovehoney-discount-code/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-10T06:00:00+00:00"
+    },
+    {
+      "title": "Ruggable Discount Code: 30% Off Rugs | December 2026",
+      "description": "Keep your floors pristine and your budget intact. Save up to 30% off machine-washable rugs, runners, mats, and pillows using Ruggable coupons plus our expert advice.",
+      "url": "https://www.wired.com/story/ruggable-discount-code/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-10T06:00:00+00:00"
+    },
+    {
+      "title": "Chirp Discount Codes: 67% Off",
+      "description": "Use these verified Chirp coupon codes and shopping tips to score up to 67% off wheels, up to 50% off refurbished products, and more.",
+      "url": "https://www.wired.com/story/chirp-discount-code/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-10T06:00:00+00:00"
+    },
+    {
+      "title": "Barkbox Promo Codes and Discounts: Up to 50% Off",
+      "description": "Save on Barkbox subscriptions, including monthly themed collections of plush toys, tough chews, and healthy snacks designed to keep your pup’s tail wagging.",
+      "url": "https://www.wired.com/story/barkbox-promo-code/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-10T06:00:00+00:00"
+    },
+    {
+      "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
+      "description": "Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and unattended for an extended period of time. The new Baseus Security V2 Pro Dash Cam 4K the company announced today offers similar functionality using a rechargeable battery and an in",
+      "url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-10T05:00:00+00:00"
+    },
+    {
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "description": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-10T03:59:52+00:00"
+    },
+    {
+      "title": "A Tiny Design Change Could Make Infrared Cameras Dramatically Cheaper",
+      "description": "Infrared cameras could become more affordable for detecting wildfires, finding gas leaks, and monitoring crops thanks to a remarkably simple change in sensor design. Humans cannot see infrared light, so we build devices that can see it for us. In some of these devices, however, part of the sensor ge",
+      "url": "https://scitechdaily.com/a-tiny-design-change-could-make-infrared-cameras-dramatically-cheaper/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-10T01:45:19+00:00"
+    },
+    {
+      "title": "House House confirms it pulled Untitled Goose Game from Xbox",
+      "description": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Microsoft a \"priority\" target in 2025 because of the company's connections with Is",
+      "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-10T00:45:02+00:00"
+    },
+    {
+      "title": "Arsenal equal unwanted 63-year record as winless run goes on",
+      "description": "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wrong?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-10T00:19:27+00:00"
+    },
+    {
+      "title": "How Liverpool's comeback kings were dethroned",
+      "description": "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-10T00:18:14+00:00"
+    },
+    {
+      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "description": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-10T00:00:10+00:00"
+    },
+    {
+      "title": "Hill suspended by NFL for rest of season",
+      "description": "Free agent Tyreek Hill is suspended by the NFL for the rest of the 2026 season, including the play-offs, for violating the league's personal conduct policy.",
+      "url": "https://www.bbc.co.uk/sport/american-football/articles/c9rkgpk1ky15o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-09T23:57:31+00:00"
+    },
+    {
+      "title": "This 12-Cent Butterfly-Inspired Device Detects Viral Proteins With Stunning Sensitivity",
+      "description": "A hidden feature of butterfly feeding may hold the key to more sensitive detection of airborne viruses and environmental pollutants. A tiny device inspired by the way butterflies drink could make detecting airborne viruses, pesticides, and other pollutants far simpler and more affordable. The coin-s",
+      "url": "https://scitechdaily.com/this-12-cent-butterfly-inspired-device-detects-viral-proteins-with-stunning-sensitivity/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-09T23:34:50+00:00"
     },
     {
       "title": "Researchers Build a Living Computer That Uses Bacteria Instead of Silicon Chips",
@@ -34,15 +210,7 @@
       "publishedAt": "2026-12-09T23:19:04+00:00"
     },
     {
-      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-      "description": "Huang's conduct has led to several investigations into Nvidia's operations.",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-09T23:14:14+00:00"
-    },
-    {
-      "title": "Can $34,000 buy you a decent job in China? This family thought so",
+      "title": "Chinese graduates are paying to secure office jobs - only to find it's not what they signed up for",
       "description": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
       "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
@@ -66,30 +234,6 @@
       "publishedAt": "2026-12-09T23:00:53+00:00"
     },
     {
-      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-      "description": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
-      "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-09T22:45:59+00:00"
-    },
-    {
-      "title": "Named midwife for every woman in maternity overhaul",
-      "description": "After a series of scandals, a £70m investment in maternity care has been announced but campaigners say nothing in the proposals will make maternity care safer.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Health",
-      "category": "Science",
-      "publishedAt": "2026-12-09T22:30:33+00:00"
-    },
-    {
-      "title": "Liverpool stunned as Porto fight back to win at Anfield",
-      "description": "Porto score two late goals to pull off a brilliant comeback and take all three points against Liverpool in the Champions League.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-09T22:26:09+00:00"
-    },
-    {
       "title": "Microsoft finally addresses years of complaints about Windows Search",
       "description": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
       "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
@@ -98,34 +242,10 @@
       "publishedAt": "2026-12-09T22:18:23+00:00"
     },
     {
-      "title": "Real Madrid beat Arsenal in six-goal Champions League thriller",
-      "description": "Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-09T22:17:22+00:00"
-    },
-    {
       "title": "Dune: Part Three ends the trilogy in breathtaking form",
       "description": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Dune: Part One and Part Two made Paul Atreides' universe feel like prime examples of what is ",
       "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
       "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-09T22:00:00+00:00"
-    },
-    {
-      "title": "‘Dune: Part Three’ Review: This Movie Offers Plenty of Vibes—and Not Much Else",
-      "description": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic.",
-      "url": "https://www.wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-09T22:00:00+00:00"
-    },
-    {
-      "title": "Howard Lutnick Is About to Sit in the Hot Seat",
-      "description": "Congressional investigators want to know if the Commerce Department gave Nvidia sensitive information.",
-      "url": "https://www.wired.com/story/howard-lutnick-is-about-to-sit-in-the-hot-seat/",
-      "source": "Wired",
       "category": "Technology",
       "publishedAt": "2026-12-09T22:00:00+00:00"
     },
@@ -154,6 +274,14 @@
       "publishedAt": "2026-12-09T21:15:28+00:00"
     },
     {
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "description": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-09T21:05:59+00:00"
+    },
+    {
       "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
       "description": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
       "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
@@ -170,22 +298,6 @@
       "publishedAt": "2026-12-09T21:00:00+00:00"
     },
     {
-      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-      "description": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
-      "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-09T21:00:00+00:00"
-    },
-    {
-      "title": "Bai makes history with victory over Wu at Shoot Out",
-      "description": "Bai Yulu makes history against Wu Yize in the Shoot Out as she becomes the first female player ever to defeat the world number one or world champion in a ranking event.",
-      "url": "https://www.bbc.co.uk/sport/snooker/articles/c6205259dgr3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-09T20:58:16+00:00"
-    },
-    {
       "title": "Alzheimer’s Protein Forces Electrons To Flow Backward, Triggering Brain Cell Damage",
       "description": "A protein linked to Alzheimer’s can make electrons flow backward inside nerve cells, flooding them with molecules that damage proteins and fuel inflammation. For decades, the hallmark protein tangles of Alzheimer’s disease have been a major focus of research, yet scientists are still unraveling exac",
       "url": "https://scitechdaily.com/alzheimers-protein-forces-electrons-to-flow-backward-triggering-brain-cell-damage/",
@@ -200,14 +312,6 @@
       "source": "Ars Technica",
       "category": "Technology",
       "publishedAt": "2026-12-09T20:36:12+00:00"
-    },
-    {
-      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
-      "description": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
-      "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-09T20:30:14+00:00"
     },
     {
       "title": "The Verge’s 2026 gift guide for dads",
@@ -258,28 +362,12 @@
       "publishedAt": "2026-12-09T19:47:51+00:00"
     },
     {
-      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
-      "description": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
-      "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-09T19:45:00+00:00"
-    },
-    {
       "title": "Scientists Say a Single Facial Photo Could Reveal How Likely You Are To Die",
       "description": "In a hospital study, an AI model outperformed routine emergency risk scoring and flagged a subgroup of low-risk patients whose risk of death was more than 13 times higher. A photograph taken in an emergency department to confirm a patient&#8217;s identity may contain clues about something far more s",
       "url": "https://scitechdaily.com/scientists-say-a-single-facial-photo-could-reveal-how-likely-you-are-to-die/",
       "source": "SciTechDaily",
       "category": "Science",
       "publishedAt": "2026-12-09T19:31:51+00:00"
-    },
-    {
-      "title": "Anker’s 140W charger can power four gadgets at once, and it’s down to $60",
-      "description": "If you’re traveling for the holidays and want to pack light, Anker’s 140W four-port charger can save you from having to lug around multiple power adapters. And right now, you can pick it up at Amazon and directly from Anker (with code WS24GCIUE2) in one of two colors for $59.99 ($30 off) , which mat",
-      "url": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-09T19:30:00+00:00"
     },
     {
       "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
@@ -296,46 +384,6 @@
       "source": "BBC Business",
       "category": "Business",
       "publishedAt": "2026-12-09T19:05:08+00:00"
-    },
-    {
-      "title": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
-      "description": "If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December 10th. It’s an impressively comfortable wireless headset for the price, one that’s compatible with PC, t",
-      "url": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-09T18:31:46+00:00"
-    },
-    {
-      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-      "description": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
-      "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-09T17:45:48+00:00"
-    },
-    {
-      "title": "Decade of acrimony spills out at chaotic Fury-Joshua news conference",
-      "description": "A coin toss, 20 minutes of incessant arguing and a decade's worth of grievances spill out as Tyson Fury and Anthony Joshua's final news conference descends into disorder.",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-09T17:40:16+00:00"
-    },
-    {
-      "title": "Norwich City boss Clement diagnosed with cancer",
-      "description": "Norwich City head coach Philippe Clement announces he has been diagnosed with pancreatic cancer and he will have an \"extended period of medical leave\" from the Championship club.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-09T17:37:23+00:00"
-    },
-    {
-      "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
-      "description": "The prediction market has launched a First Amendment legal challenge to Utah’s attempted ban, claiming that it’s a free speech issue for traders.",
-      "url": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-09T17:25:52+00:00"
     },
     {
       "title": "Burnham holds cross-party talks on social care ahead of review",
@@ -362,38 +410,6 @@
       "publishedAt": "2026-12-09T15:57:27+00:00"
     },
     {
-      "title": "Bowlers shine but familiar errors hurt England in warm-up",
-      "description": "England dismiss a Cricket South Africa XI for 52 but familiar batting errors prevent further time in the middle on day one of their warm-up in Durban.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cvze72kld87go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-09T15:43:00+00:00"
-    },
-    {
-      "title": "Ancient Rocks Reveal How Life Rebounded After the Dinosaur-Killing Asteroid",
-      "description": "The everyday activities of prehistoric animals, preserved in Colorado&#8217;s rocks, offer clues to how life rebuilt itself after one of Earth&#8217;s greatest catastrophes. A buried turtle nest, the healed bite wounds of a prehistoric alligator, and insect tunnels in fossilized leaves are helping s",
-      "url": "https://scitechdaily.com/ancient-rocks-reveal-how-life-rebounded-after-the-dinosaur-killing-asteroid/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-09T15:22:48+00:00"
-    },
-    {
-      "title": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
-      "description": "Small-caliber impact launchers and pepper balls are among the so-called “less lethal weaponry” being stocked across the country. Despite the name, the UN warns these weapons can still be fatal.",
-      "url": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-09T14:02:25+00:00"
-    },
-    {
-      "title": "Amazon Bee Eclipse Review: AI Notetaking Assistant",
-      "description": "The Eclipse ditches the always-on wristband form factor of the Bee Frontier in favor of a sleeker credit-card shape.",
-      "url": "https://www.wired.com/review/amazon-bee-eclipse/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-09T14:00:00+00:00"
-    },
-    {
       "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
       "description": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
       "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
@@ -418,14 +434,6 @@
       "publishedAt": "2026-12-09T11:00:38+00:00"
     },
     {
-      "title": "A resurgence for the soap that grows on trees",
-      "description": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-09T00:00:08+00:00"
-    },
-    {
       "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
       "description": "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot.The law",
       "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
@@ -448,14 +456,6 @@
       "source": "The Guardian",
       "category": "Business",
       "publishedAt": "2026-12-08T11:00:48+00:00"
-    },
-    {
-      "title": "Allow scientists to experiment on more advanced embryos, says major report",
-      "description": "Extending the legal limit from 14 days after an egg is fertilised up to 30 days would help those studying things like infertility, scientists say.",
-      "url": "https://www.bbc.co.uk/news/articles/ck987mpr504do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Health",
-      "category": "Science",
-      "publishedAt": "2026-12-08T00:28:25+00:00"
     }
   ]
 }
