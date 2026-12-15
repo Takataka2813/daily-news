@@ -1,69 +1,405 @@
 {
-  "updatedAt": "2026-12-14T09:20:30.229490+00:00",
+  "updatedAt": "2026-12-15T05:47:03.880238+00:00",
   "articles": [
+    {
+      "title": "US signs trade deals with Vietnam and India at G20",
+      "description": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-15T04:05:57+00:00"
+    },
+    {
+      "title": "Archaeologists Uncover the World’s Oldest Known Evidence of Incense Burning",
+      "description": "Ancient discoveries in Arabia suggest that the human tradition of burning fragrant plants has roots in communities that lived long before the civilizations historically associated with incense. People still burn incense for many reasons, from religious worship to the simple pleasure of filling a roo",
+      "url": "https://scitechdaily.com/archaeologists-uncover-the-worlds-oldest-known-evidence-of-incense-burning/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-15T01:48:55+00:00"
+    },
+    {
+      "title": "Social care failings enough to make blood boil, says government review",
+      "description": "Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.",
+      "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "category": "Science",
+      "publishedAt": "2026-12-15T00:41:44+00:00"
+    },
+    {
+      "title": "Human Skin Inspires a Remarkable New Fire-Resistant Material",
+      "description": "Scientists have taken inspiration from human skin to develop a protective coating that combines water resistance with exceptional flame retardancy. A new protective coating inspired by human skin can repel water, withstand repeated bending, and suppress flames before they spread. The material could ",
+      "url": "https://scitechdaily.com/human-skin-inspires-a-remarkable-new-fire-resistant-material/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-15T00:37:51+00:00"
+    },
+    {
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "description": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-15T00:03:13+00:00"
+    },
+    {
+      "title": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
+      "description": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-14T23:43:46+00:00"
+    },
+    {
+      "title": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It",
+      "description": "After weeks of outrage, Chipotle has ditched a new clamshell grill design that has been an uncontroversial staple of McDonald’s, Chili’s, and other fast-food restaurants for years.",
+      "url": "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T23:36:08+00:00"
+    },
+    {
+      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+      "description": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others cla",
+      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T23:29:12+00:00"
+    },
+    {
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "description": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-14T23:27:58+00:00"
+    },
+    {
+      "title": "AI May Have Solved One of Math’s Greatest Mysteries",
+      "description": "A mathematician says he’s solved one of math’s oldest mysteries with AI. His proposed proof runs to more than 17 million lines of code. On Friday, Turkish-American mathematician and Anthropic employee Levent Alpöge announced he had produced a proof of the Riemann hypothesis, one of the most importan",
+      "url": "https://scitechdaily.com/ai-may-have-solved-one-of-maths-greatest-mysteries/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-14T23:26:40+00:00"
+    },
+    {
+      "title": "Former winners Smith and Cross progress to second round",
+      "description": "Former champions Michael Smith and Rob Cross progress to the second round of the PDC World Championship with comfortable victories.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c6lywe7e012po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-14T23:16:29+00:00"
+    },
+    {
+      "title": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
+      "description": "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-14T23:10:23+00:00"
+    },
+    {
+      "title": "Who has made Troy's Premier League team of the week?",
+      "description": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnvvz0j12o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-14T23:05:20+00:00"
+    },
+    {
+      "title": "Hull punish Spurs' early errors to extend unbeaten run",
+      "description": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-14T22:32:57+00:00"
+    },
+    {
+      "title": "Kodiak launches daily driverless freight runs in Texas",
+      "description": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and ",
+      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T22:00:00+00:00"
+    },
+    {
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "description": "The NemesIIS fallout is still very much in play.",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T21:38:06+00:00"
+    },
+    {
+      "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+      "description": "\"The booster is meant to land with tiny residuals.\"",
+      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T21:28:02+00:00"
+    },
+    {
+      "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+      "description": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T21:18:21+00:00"
+    },
+    {
+      "title": "Lack of response to Tarling death unbearable, says father",
+      "description": "The father of cyclist Fin Tarling, who died in a collision with a van during a race, says there has been an \"unbearable\" lack of subsequent action from the sport's world governing body.",
+      "url": "https://www.bbc.co.uk/sport/cycling/articles/cx4gnqygjnleo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-14T21:12:15+00:00"
+    },
+    {
+      "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
+      "description": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
+      "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T21:00:25+00:00"
+    },
+    {
+      "title": "The EPA is about to pull the plug on 30 years of environmental records",
+      "description": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden adm",
+      "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T20:48:44+00:00"
+    },
+    {
+      "title": "The Way Your Brain Remembers Bad Experiences May Hold the Key to Treating Depression",
+      "description": "The way the brain remembers unpleasant experiences may offer clues to whether an antidepressant is working and eventually help doctors personalize depression treatment. For someone living with depression, trying a new antidepressant can mean waiting a month or longer to find out whether it helps. If",
+      "url": "https://scitechdaily.com/the-way-your-brain-remembers-bad-experiences-may-hold-the-key-to-treating-depression/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-14T20:40:52+00:00"
+    },
+    {
+      "title": "The looming shortage of astronaut transportation is no longer theoretical",
+      "description": "Only Vast Space has secured transportation for its mission to the ISS.",
+      "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T20:12:41+00:00"
+    },
+    {
+      "title": "Nearly 90% of Americans Believe This Outdated Rule About Antibiotics",
+      "description": "Taking antibiotics for longer isn’t always better for your health, yet many Americans still favor longer treatments even when shorter courses are equally effective. If you start feeling better a few days after taking antibiotics, you might wonder whether you really need to take the rest. For years, ",
+      "url": "https://scitechdaily.com/nearly-90-of-americans-believe-this-outdated-rule-about-antibiotics/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-14T20:05:47+00:00"
+    },
+    {
+      "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+      "description": "Tooling and permissions issues led to a delay in automated recovery.",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T19:47:27+00:00"
+    },
+    {
+      "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
+      "description": "It even tests modded EVs to ensure their range isn't too diminished.",
+      "url": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T19:42:07+00:00"
+    },
+    {
+      "title": "One label is about to change how you shop online",
+      "description": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change which products you see o",
+      "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T19:41:50+00:00"
+    },
+    {
+      "title": "Vitamin D Could Help Reduce Cancer Deaths, but Only for Certain People",
+      "description": "New research suggests that correcting vitamin D deficiency could help reduce cancer deaths, a potential benefit overlooked in previous clinical trials. Vitamin D deficiency is widespread among older adults and people with cancer, and numerous observational studies have linked low vitamin D levels to",
+      "url": "https://scitechdaily.com/vitamin-d-could-help-reduce-cancer-deaths-but-only-for-certain-people/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-14T19:30:51+00:00"
+    },
+    {
+      "title": "Fury does not need to fight anymore - Warren",
+      "description": "Boxing promoter Frank Warren says he does not feel that Tyson Fury needs to fight again - but a rematch with Anthony Joshua could still happen.",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cwr7gdk553g5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-14T19:03:29+00:00"
+    },
+    {
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "description": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click ",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T19:00:00+00:00"
+    },
+    {
+      "title": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs",
+      "description": "I tried four sets of these retro-inspired LED bulbs on my tree, in my windows, and above my front door. All had the warm glow I remember from vintage incandescent bulbs.",
+      "url": "https://www.wired.com/review/tru-tone-christmas-lights/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T18:32:41+00:00"
+    },
+    {
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "description": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T18:32:19+00:00"
+    },
+    {
+      "title": "The 8 Best Movies to Stream Right Now (December 2026)",
+      "description": "Ray Gunn, Junk Head, and Klaus are among the films deserving of your eyeballs this month.",
+      "url": "https://www.wired.com/story/the-8-best-movies-to-stream-in-december/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T18:18:03+00:00"
+    },
+    {
+      "title": "The sweat-resistant Beats 360 headphones are back to their best price",
+      "description": "If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have returned to their all-time low of $249 ($101 off) at Amazon, Best Buy, and Walmart. Unlike most over-ear headphones, the 360 are built to better wi",
+      "url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T18:17:55+00:00"
+    },
+    {
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "description": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the ",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T18:16:12+00:00"
+    },
+    {
+      "title": "MultiPail’s Creator Has Big Plans for His Viral Bucket",
+      "description": "The internet is losing its mind over a blue 5-gallon pail. The inventor spoke to WIRED about how his MultiPail became “Bucket 2.”",
+      "url": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T18:03:33+00:00"
+    },
+    {
+      "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
+      "description": "Microsoft says it has fixed an issue that \"incorrectly suspended\" many players.",
+      "url": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T17:55:56+00:00"
+    },
+    {
+      "title": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
+      "description": "The STOP CSAM Act, attached to a defense bill the House hopes to pass this week, would let survivors sue platforms for reckless conduct but may also push companies to scan encrypted files.",
+      "url": "https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T17:55:49+00:00"
+    },
+    {
+      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+      "description": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-14T17:52:09+00:00"
+    },
+    {
+      "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+      "description": "White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegalDonald Trump’s battle to oust the US Federal Reserve governor Lisa Cook from her seat continued on Monday, with White House officials conducting a closed-door hearing over whether to move fo",
+      "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+      "source": "The Guardian",
+      "category": "Business",
+      "publishedAt": "2026-12-14T17:21:14+00:00"
+    },
+    {
+      "title": "Mexican Cattle Ranchers Are Using Kalshi to Hedge Against Screwworms",
+      "description": "A flesh-eating parasite has disrupted the cross-border cattle trade. Now, ranchers are wagering on when they could sell their livestock to the US.",
+      "url": "https://www.wired.com/story/mexican-cattle-ranchers-are-using-kalshi-to-hedge-against-screwworms/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T17:03:51+00:00"
+    },
+    {
+      "title": "Google Takes on Meta’s Muse With Gemini Agent",
+      "description": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T17:01:57+00:00"
+    },
+    {
+      "title": "After 8 Years in Space, BepiColombo Just Made History at Mercury",
+      "description": "After eight years of space travel and a challenging arrival, BepiColombo has made history as the first mission to place two spacecraft in orbit around Mercury simultaneously. After eight years of traveling through the inner Solar System and several months of carefully coordinated arrival maneuvers, ",
+      "url": "https://scitechdaily.com/after-8-years-in-space-bepicolombo-just-made-history-at-mercury/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-14T16:21:48+00:00"
+    },
+    {
+      "title": "NASA Fires Up Powerful Rocket Engine in Critical Test for Humanity’s Return to the Moon",
+      "description": "NASA has successfully fired a powerful rocket engine in a crucial test that brings future Moon landings and human missions to Mars one step closer. NASA successfully fired a powerful RS-25 rocket engine on November 18, completing an important test designed to support future Artemis missions to the M",
+      "url": "https://scitechdaily.com/nasa-fires-up-powerful-rocket-engine-in-critical-test-for-humanitys-return-to-the-moon/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-14T15:46:40+00:00"
+    },
+    {
+      "title": "Trade wars, real wars and the economics of the G20",
+      "description": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+      "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-14T15:44:55+00:00"
+    },
+    {
+      "title": "How Man Utd defence has got worse - and a dilemma for January",
+      "description": "Manchester United can't stop conceding goals and it risks costing them their place in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-14T13:07:01+00:00"
+    },
+    {
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "description": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-14T12:53:07+00:00"
+    },
     {
       "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
       "description": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
       "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Business",
-      "publishedAt": "2026-12-14T08:45:52+00:00"
+      "publishedAt": "2026-12-14T12:31:22+00:00"
     },
     {
-      "title": "Man City appeal against financial breaches verdict set to start",
-      "description": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-14T08:44:40+00:00"
+      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+      "description": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
+      "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-14T12:00:00+00:00"
     },
     {
-      "title": "New Zealand superstar Barrett to join Bristol",
-      "description": "Bristol Bears announce a deal to bring New Zealand star Beauden Barrett to English Prem Rugby next season.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-14T08:12:56+00:00"
-    },
-    {
-      "title": "Battles England must win to have any chance of beating SA",
-      "description": "The key battles England must overcome to stand any chance in their difficult task of another Test series win in South Africa.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-14T07:32:21+00:00"
-    },
-    {
-      "title": "Bills deny Packers as 49ers book play-off spot - NFL week 14",
-      "description": "The Buffalo Bills bounce back to beat the Green Bay Packers while the San Francisco 49ers become the first team to book their spot in the NFL play-offs.",
-      "url": "https://www.bbc.co.uk/sport/american-football/articles/c6m25rl79my2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-14T07:12:50+00:00"
-    },
-    {
-      "title": "Anthropic boss says 'we don't know how' AI models work",
-      "description": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
-      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
+      "title": "Kristen Welker on prepping for Meet the Press, exhilarating interviews – and grilling Trump",
+      "description": "‘Common Ground’ series, pairing Democrats and Republicans, has become important franchise for NBCAfter more than three years as moderator of television’s longest-running show, NBC’s Meet the Press, Kristen Welker has developed a reputation among the US’s top lawmakers for difficult questions and ext",
+      "url": "https://www.theguardian.com/media/2026/dec/14/kristen-welker-meet-the-press-interview",
+      "source": "The Guardian",
       "category": "Business",
-      "publishedAt": "2026-12-14T04:45:19+00:00"
-    },
-    {
-      "title": "NASA’s Roman Space Telescope Blocks 99.9999% of a Star’s Light To Reveal Hidden Worlds",
-      "description": "NASA’s Roman Space Telescope has effectively “turned off” a star, opening an extraordinary new window into hidden planetary worlds and bringing the search for alien life a step closer. NASA’s Nancy Grace Roman Space Telescope has accomplished an extraordinary feat: making a nearby star almost comple",
-      "url": "https://scitechdaily.com/nasas-roman-space-telescope-blocks-99-9999-of-a-stars-light-to-reveal-hidden-worlds/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-14T01:56:22+00:00"
-    },
-    {
-      "title": "Scientists Have a Clever New Idea for How Aliens Might Contact Earth",
-      "description": "Rather than targeting individual stars, scientists searching for extraterrestrial intelligence are tracking a moving point in the sky that distant civilizations could independently recognize. An extraterrestrial civilization could know exactly where Earth is and still struggle to get our attention. ",
-      "url": "https://scitechdaily.com/scientists-have-a-clever-new-idea-for-how-aliens-might-contact-earth/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-14T00:45:44+00:00"
+      "publishedAt": "2026-12-14T11:00:21+00:00"
     },
     {
       "title": "Should I ask my family to pay towards Christmas dinner?",
@@ -74,292 +410,12 @@
       "publishedAt": "2026-12-14T00:01:45+00:00"
     },
     {
-      "title": "Should India's bank customers be worried about their money?",
-      "description": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-13T23:34:11+00:00"
-    },
-    {
-      "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
-      "description": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-13T23:23:53+00:00"
-    },
-    {
-      "title": "Six Million Gamers Help Scientists Uncover New Clues To Gut Disease",
-      "description": "Video game puzzles are helping scientists investigate gut bacteria that may hold clues to future treatments for inflammatory bowel disease. Since 2020, more than six million people have helped scientists study the microbes living in the human gut simply by playing a video game. Now, a research team ",
-      "url": "https://scitechdaily.com/six-million-gamers-help-scientists-uncover-new-clues-to-gut-disease/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-13T22:22:11+00:00"
-    },
-    {
-      "title": "Study Finds That Dietary Fiber Is Key to Lowering Blood Pressure",
-      "description": "Eating more fiber may help keep blood pressure in check by calming inflammation, according to new preclinical research. When gut bacteria break down the fiber we eat, they make the large intestine more acidic. It turns out that this ordinary part of digestion may help prevent the kind of inflammatio",
-      "url": "https://scitechdaily.com/study-finds-that-dietary-fiber-is-key-to-lowering-blood-pressure/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-13T21:47:01+00:00"
-    },
-    {
-      "title": "Aston Martin ditch sponsor that supplies Israeli army",
-      "description": "Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-13T21:14:00+00:00"
-    },
-    {
-      "title": "This Popular Type of Ultraprocessed Food May Be Aging You Faster",
-      "description": "Of nine categories of ultraprocessed foods, one stood out for its consistent link to faster biological aging in a study of nearly 1,800 adults. A cup of yogurt and a hot dog can both qualify as ultraprocessed foods. Yet when Virginia Tech researchers looked for signs of aging in people’s DNA, the tw",
-      "url": "https://scitechdaily.com/this-popular-type-of-ultraprocessed-food-may-be-aging-you-faster/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-13T21:12:04+00:00"
-    },
-    {
-      "title": "Bayern want Spurs winger Moore - Monday's gossip",
-      "description": "Bayern Munich are planning a move for Tottenham Hotspur's Mikey Moore, Real Madrid's Trent Alexander-Arnold is not for sale and Liverpool rule out a potential January exit for Ryan Gravenberch.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crz9dzgp1419o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-13T20:40:15+00:00"
-    },
-    {
-      "title": "Justice made more music for GTA VI than the rest of their albums combined",
-      "description": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Aug&#233; created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to ta",
-      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-13T19:43:13+00:00"
-    },
-    {
-      "title": "Kane wins BBC Sports Personality of the Year 2026",
-      "description": "England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-13T19:42:44+00:00"
-    },
-    {
-      "title": "Researchers Uncover a Mysterious New Bat Species in Brazil’s Vanishing Forests",
-      "description": "A newly recognized dog-faced bat species lives mainly in one of Brazil’s most heavily deforested biomes, yet scientists know remarkably little about its life. A small, cinnamon-brown bat from southern South America has finally been recognized as a separate species from its darker-furred relatives in",
-      "url": "https://scitechdaily.com/researchers-uncover-a-mysterious-new-bat-species-in-brazils-vanishing-forests/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-13T17:38:22+00:00"
-    },
-    {
-      "title": "Wallabies Were the First Known Animals Humans Carried Across the Sea 42,000 Years Ago",
-      "description": "Ancient wallaby remains suggest that Ice Age seafarers were already bringing animals with them to make remote, resource-poor islands habitable. Around 42,000 years ago, prehistoric humans appear to have carried live wallabies across more than 100 kilometers (62 miles) of open ocean to islands in wha",
-      "url": "https://scitechdaily.com/wallabies-were-the-first-known-animals-humans-carried-across-the-sea-42000-years-ago/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-13T17:03:01+00:00"
-    },
-    {
-      "title": "Making Cancer Cells “Harder” Could Help Stop Cancer From Spreading",
-      "description": "Scientists have uncovered a molecular mechanism that helps cancer cells evade destruction by the immune system. A drug that makes cancer cells physically harder could help the immune system stop tumors from spreading. In animal models of metastatic breast cancer, researchers found that activating a ",
-      "url": "https://scitechdaily.com/making-cancer-cells-harder-could-help-stop-cancer-from-spreading/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-13T16:28:56+00:00"
-    },
-    {
-      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-      "description": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch ",
-      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-13T15:34:23+00:00"
-    },
-    {
-      "title": "My favorite albums of 2026",
-      "description": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definitely ",
-      "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-13T15:30:00+00:00"
-    },
-    {
-      "title": "Sega wants players to vote on what franchise to bring back in 2027",
-      "description": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its storied history. SEGA ",
-      "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-13T15:28:44+00:00"
-    },
-    {
-      "title": "Boox’s Picco takes the tiny e-reader crown",
-      "description": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s attempt to compete with Xteink’s e-readers by trading Android for simplified software that focuses on re",
-      "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-13T15:00:00+00:00"
-    },
-    {
-      "title": "Why I’m returning the hottest cameras of the year",
-      "description": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly lit auditorium? I'd never gotten any decent video in this room with my DJI Osmo Poc",
-      "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-13T14:00:00+00:00"
-    },
-    {
-      "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
-      "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started Barbe",
-      "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-13T13:00:00+00:00"
-    },
-    {
-      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-      "description": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
-      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-13T12:05:14+00:00"
-    },
-    {
-      "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
-      "description": "The brand’s new, less expensive beverage fridge looks great and improves on some basics. I just wish its smart tech could accurately keep track of my drinks.",
-      "url": "https://www.wired.com/review/rocco-essential-fridge/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-13T12:04:00+00:00"
-    },
-    {
       "title": "Is the US economy struggling or booming? Depends on your subway stop",
       "description": "In cities such as New York and Philadelphia, you can map the extremes of the ‘K-shaped’ economy street by streetWant to see a booming economy? Visit New York City or Philadelphia. Want to see an economy in trouble? Visit the very same cities.In New York, vacancies on Madison Avenue are at a 20-year ",
       "url": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
       "source": "The Guardian",
       "category": "Business",
       "publishedAt": "2026-12-13T12:00:05+00:00"
-    },
-    {
-      "title": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
-      "description": "Da Gild is one of the most influential social media spaces for The Gilded Age commentary. It was started by Black users—but white people want in.",
-      "url": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-13T12:00:00+00:00"
-    },
-    {
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "description": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-13T11:30:00+00:00"
-    },
-    {
-      "title": "Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools",
-      "description": "This holiday season, get a gift they will actually use (and love). Plus, get an extra 20 percent off for a limited time with this Dyson promo code.",
-      "url": "https://www.wired.com/story/dyson-holiday-sale-december-2026/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-13T10:45:00+00:00"
-    },
-    {
-      "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
-      "description": "“There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs happen.”",
-      "url": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-13T10:00:00+00:00"
-    },
-    {
-      "title": "Palace warning over Andrew bankers' North Korea links",
-      "description": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-13T06:01:25+00:00"
-    },
-    {
-      "title": "How to keep your parcels safe from thieves ahead of Christmas",
-      "description": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-13T01:30:35+00:00"
-    },
-    {
-      "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-      "description": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
-      "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-13T00:27:57+00:00"
-    },
-    {
-      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-      "description": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
-      "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-13T00:03:30+00:00"
-    },
-    {
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "description": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in thei",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-12T19:13:02+00:00"
-    },
-    {
-      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-      "description": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-12T13:00:00+00:00"
-    },
-    {
-      "title": "For sale: Custom space program, ready to launch",
-      "description": "Countries no longer need a national space program. What does that mean for geopolitics?",
-      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-12T12:11:14+00:00"
-    },
-    {
-      "title": "What’s ruining grandma’s recipes? It’s probably Wall Street",
-      "description": "As food companies find new ways to cut costs, US bakers are finding that ingredient changes and shrinking packaging is wreaking havoc on beloved family recipesBernie remembers when her favorite recipe for a chocolate bundt cake required just a single box of cake mix.Adding in Kahlúa liqueur and topp",
-      "url": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
-      "source": "The Guardian",
-      "category": "Business",
-      "publishedAt": "2026-12-12T12:00:33+00:00"
-    },
-    {
-      "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
-      "description": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.",
-      "url": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-12T12:00:00+00:00"
-    },
-    {
-      "title": "The Arctic Gets a Failing Report Card for 2026",
-      "description": "Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin.",
-      "url": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-12T11:30:00+00:00"
-    },
-    {
-      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-      "description": "95,000 pages: A transcription odyssey.",
-      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-12T11:00:57+00:00"
     }
   ]
 }
