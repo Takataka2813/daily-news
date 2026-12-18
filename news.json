@@ -1,45 +1,373 @@
 {
-  "updatedAt": "2026-12-17T15:27:41.738190+00:00",
+  "updatedAt": "2026-12-18T00:11:40.348979+00:00",
   "articles": [
     {
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "description": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both A",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T15:00:00+00:00"
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "description": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-18T00:02:50+00:00"
     },
     {
-      "title": "GTA VI had the biggest game launch in US history",
-      "description": "We already knew that Grand Theft Auto VI had a very good launch day, and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana, GTA VI had the biggest video game launch in US history in terms of dollar sales, and it's alread",
-      "url": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T14:54:28+00:00"
+      "title": "Why some cyclists run red lights - and what could stop them",
+      "description": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-18T00:01:55+00:00"
     },
     {
-      "title": "Rangers' Neil out for two months after operation",
-      "description": "Rangers vice-captain Dan Neil faces around eight weeks after having an operation on a broken collarbone.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o?at_medium=RSS&at_campaign=rss",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "description": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push n",
+      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T23:52:44+00:00"
+    },
+    {
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "description": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-17T23:22:33+00:00"
+    },
+    {
+      "title": "Scientists Discover a Way To Eat Less Without Medication or Conscious Effort",
+      "description": "A small study revealed that gentle nerve stimulation can slow eating and reduce food intake without diminishing feelings of fullness. A mild electrical signal delivered through the skin of the neck could help people eat less without consciously changing their eating habits. In a study of 24 particip",
+      "url": "https://scitechdaily.com/scientists-discover-a-way-to-eat-less-without-medication-or-conscious-effort/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-17T23:20:53+00:00"
+    },
+    {
+      "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
+      "description": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
+      "url": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T23:18:08+00:00"
+    },
+    {
+      "title": "Third seed Price knocked out of World Championship",
+      "description": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "category": "Sports",
-      "publishedAt": "2026-12-17T14:20:42+00:00"
+      "publishedAt": "2026-12-17T23:16:12+00:00"
+    },
+    {
+      "title": "Vrancken's Hearts keep believing to secure landmark win",
+      "description": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-17T23:14:55+00:00"
+    },
+    {
+      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+      "description": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-17T23:09:32+00:00"
+    },
+    {
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "description": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publ",
+      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T23:05:35+00:00"
+    },
+    {
+      "title": "Netflix will stream the World Cup in 2030 and 2034",
+      "description": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on [&#8230",
+      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T23:04:20+00:00"
+    },
+    {
+      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+      "description": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-17T22:30:26+00:00"
+    },
+    {
+      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+      "description": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward an",
+      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T22:00:03+00:00"
+    },
+    {
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "description": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of t",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T21:56:23+00:00"
+    },
+    {
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "description": "OpenAI canceled plans to unveil the gadget this year.",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T21:45:45+00:00"
+    },
+    {
+      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "description": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T21:19:42+00:00"
+    },
+    {
+      "title": "I’ve tested many Switch 2 controllers, and these are the best",
+      "description": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention g",
+      "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T21:00:00+00:00"
+    },
+    {
+      "title": "Celebrate the holidays with this nanoscale Christmas tree",
+      "description": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T20:51:14+00:00"
+    },
+    {
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+      "description": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-17T20:47:12+00:00"
+    },
+    {
+      "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+      "description": "Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane—and spoke to Mahn, who claims to be in Russia.",
+      "url": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T20:47:10+00:00"
+    },
+    {
+      "title": "Scientists Are Rewriting the Rules of Manufacturing, One Atom at a Time",
+      "description": "Copper seems like a simple material, yet the way its crystals fit together can influence how efficiently it carries the high-frequency signals that connect our world. A mirror used to print patterns on computer chips can be more than 10 centimeters across. Yet a tiny imperfection on its surface, sma",
+      "url": "https://scitechdaily.com/scientists-are-rewriting-the-rules-of-manufacturing-one-atom-at-a-time/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-17T20:27:43+00:00"
+    },
+    {
+      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+      "description": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 of",
+      "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T20:15:00+00:00"
+    },
+    {
+      "title": "Tiny Lasers Could Make Future Computers Faster and More Energy Efficient",
+      "description": "Tiny lasers could help future computers perform calculations using light, potentially making them faster and more energy efficient. A new way of stacking materials just a few atoms thick could make it cheaper to build miniature lasers into computers. Researchers at UCLA used the technique to create ",
+      "url": "https://scitechdaily.com/tiny-lasers-could-make-future-computers-faster-and-more-energy-efficient/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-17T19:52:16+00:00"
+    },
+    {
+      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+      "description": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T19:51:27+00:00"
+    },
+    {
+      "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
+      "description": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
+      "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T19:36:49+00:00"
+    },
+    {
+      "title": "How debutant Tribe seized the day in the Bullring",
+      "description": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-17T19:32:40+00:00"
+    },
+    {
+      "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
+      "description": "British equestrian stars tell BBC Sport they are \"worried\" that the sport's disciplines have missed out on an automatic spot at the Brisbane 2032 Olympics.",
+      "url": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-17T19:25:59+00:00"
+    },
+    {
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "description": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T19:18:22+00:00"
+    },
+    {
+      "title": "CERN Physicists Are Closing In on One of the God Particle’s Best-Kept Secrets",
+      "description": "Physicists are closing in on a rare Higgs boson decay that could help answer a fundamental question about how matter gets its mass. For every 5,000 Higgs bosons that break apart, physicists expect just one to produce a pair of particles called muons. Spotting this rare event is particularly difficul",
+      "url": "https://scitechdaily.com/cern-physicists-are-closing-in-on-one-of-the-god-particles-best-kept-secrets/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-17T19:17:17+00:00"
+    },
+    {
+      "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+      "description": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firmLutnick testifies to Senate committee – follow liveHoward Lutnick, the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators on Thursday who grilled",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+      "source": "The Guardian",
+      "category": "Business",
+      "publishedAt": "2026-12-17T19:15:50+00:00"
+    },
+    {
+      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
+      "description": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB [&#8230;]",
+      "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T19:15:00+00:00"
+    },
+    {
+      "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
+      "description": "Lawmakers say the ban protects national security. Critics say it locks Americans out of cheap EVs.",
+      "url": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T19:02:36+00:00"
+    },
+    {
+      "title": "Olympic gold medallist Dixon dies aged 91",
+      "description": "Winter Olympic gold medallist Robin Dixon, known as Lord Glentoran, dies aged 91.",
+      "url": "https://www.bbc.co.uk/sport/articles/c84gnnv3925lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-17T18:56:31+00:00"
+    },
+    {
+      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "description": "TikTok plans to appeal the Digital Services Act ruling.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T18:46:25+00:00"
+    },
+    {
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+      "description": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T18:42:51+00:00"
+    },
+    {
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "description": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T18:16:09+00:00"
+    },
+    {
+      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+      "description": "Is it worth putting some extra power into a standard commuter bike package?",
+      "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T17:57:09+00:00"
+    },
+    {
+      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+      "description": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+      "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-17T17:26:57+00:00"
+    },
+    {
+      "title": "Caution: That typeface could be hazardous to your driving",
+      "description": "One ISO15008 typeface increased errors by 18 percent compared to another.",
+      "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T17:03:13+00:00"
+    },
+    {
+      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+      "description": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
+      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+      "description": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T16:51:38+00:00"
+    },
+    {
+      "title": "EPA Rolls Back Climate Protections As Scientists Uncover Even Greater Health Risks",
+      "description": "As the EPA withdraws a key climate finding, researchers say the health risks of climate change are clearer and broader than they were nearly two decades ago. When the U.S. Environmental Protection Agency (EPA) examined how climate change could harm Americans’ health in 2009, extreme weather made the",
+      "url": "https://scitechdaily.com/epa-rolls-back-climate-protections-as-scientists-uncover-even-greater-health-risks/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-17T16:41:08+00:00"
+    },
+    {
+      "title": "Better than Sven's start but ultras unhappy - meet Serie A's shock leaders",
+      "description": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-17T16:29:22+00:00"
+    },
+    {
+      "title": "Scientists Achieve Remarkable Results With a New Approach to Blood Cancer Treatment",
+      "description": "Early clinical trial results suggest that blood cancer can remain undetectable in some patients for months after a short course of immunotherapy ends. Doctors could still find traces of blood cancer in 37 patients whose initial treatment had gone well. After a few months of immunotherapy, 92% of the",
+      "url": "https://scitechdaily.com/scientists-achieve-remarkable-results-with-a-new-approach-to-blood-cancer-treatment/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-17T16:06:14+00:00"
     },
     {
       "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-      "description": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
+      "description": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
       "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Business",
-      "publishedAt": "2026-12-17T14:19:13+00:00"
+      "publishedAt": "2026-12-17T15:34:08+00:00"
     },
     {
-      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-      "description": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
-      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T14:10:45+00:00"
+      "title": "Cancer Cells Have a Strange Electrical Weakness Scientists Want To Exploit",
+      "description": "Scientists may be able to tell a cancer cell from a healthy one simply by watching how it moves in an electric field. The electrical changes that may help cancer cells survive and spread could also give scientists a way to find them in a blood sample or interfere with a tumor’s growth. Every cell [.",
+      "url": "https://scitechdaily.com/cancer-cells-have-a-strange-electrical-weakness-scientists-want-to-exploit/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-17T15:31:00+00:00"
     },
     {
       "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
@@ -58,22 +386,6 @@
       "publishedAt": "2026-12-17T14:03:48+00:00"
     },
     {
-      "title": "GTA VI has made me obsessed with virtual photography",
-      "description": "Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been \"everyone is playing a different game\" - devoted bird-watchers, Ocean's Eleven-level heist planners, or efficient killers ",
-      "url": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T14:00:00+00:00"
-    },
-    {
-      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-      "description": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-      "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-17T13:43:08+00:00"
-    },
-    {
       "title": "Flu warning ahead of Christmas parties",
       "description": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.",
       "url": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss",
@@ -82,68 +394,12 @@
       "publishedAt": "2026-12-17T13:38:04+00:00"
     },
     {
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "description": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T13:30:00+00:00"
-    },
-    {
-      "title": "Talksport apologises for Nicholas' suicide remark",
-      "description": "Talksport apologises after commentator Mark Nicholas makes a reference to suicide on the opening day of England's first Test in South Africa.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-17T13:17:53+00:00"
-    },
-    {
       "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-      "description": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect usersBusiness live – latest updatesThe European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app.The ",
+      "description": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect usersThe European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app.The EU executive body said the Chi",
       "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
       "source": "The Guardian",
       "category": "Business",
       "publishedAt": "2026-12-17T13:16:11+00:00"
-    },
-    {
-      "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
-      "description": "The European Commission says the platform breached its Digital Services Act by neglecting to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults.",
-      "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T13:10:27+00:00"
-    },
-    {
-      "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
-      "description": "TikTok has been fined &#8364;1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and p",
-      "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T13:07:21+00:00"
-    },
-    {
-      "title": "England's World Cup group stage TV picks revealed",
-      "description": "The BBC will show England's final two group-stage matches at next summer's Women's World Cup in Brazil.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-17T13:00:10+00:00"
-    },
-    {
-      "title": "Science Corp. is making a \"living\" brain implant",
-      "description": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
-      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T13:00:01+00:00"
-    },
-    {
-      "title": "Your Govee smart Christmas lights could have given a hacker your home address",
-      "description": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before you buy, you might want to hear how Govee, one of the leaders in the category, handled a massive security snafu. In October, a hacker realized [&#82",
-      "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T13:00:00+00:00"
     },
     {
       "title": "This Tiny Invasive Predator May Be Damaging the Great Lakes Without Even Killing Its Prey",
@@ -154,172 +410,12 @@
       "publishedAt": "2026-12-17T12:48:04+00:00"
     },
     {
-      "title": "ESA member states approve 1% of funding required for human spaceflight program",
-      "description": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
-      "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T12:15:24+00:00"
-    },
-    {
-      "title": "Scientists Crack the Mystery of Why Eggs Are So Strong Yet So Fragile",
-      "description": "What look like tiny imperfections inside an emu eggshell could teach engineers how to make materials that withstand everyday use yet come apart easily when needed. An egg can hold together even if its shell cracks under the weight of a parent bird. Just beneath the shell lies a thin, stretchy membra",
-      "url": "https://scitechdaily.com/scientists-crack-the-mystery-of-why-eggs-are-so-strong-yet-so-fragile/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-17T12:13:26+00:00"
-    },
-    {
-      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-      "description": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-      "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-17T12:02:26+00:00"
-    },
-    {
-      "title": "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
+      "title": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
       "description": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay togetherFormer Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the company’s “Genius Bar” repair service.The worker co-op is to be called Acore, a refe",
       "url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
       "source": "The Guardian",
       "category": "Business",
       "publishedAt": "2026-12-17T12:00:38+00:00"
-    },
-    {
-      "title": "Open models had a moment this year: Here's what you need to know about them.",
-      "description": "Experts explain why open models don’t work quite like open source software.",
-      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T12:00:05+00:00"
-    },
-    {
-      "title": "Tesla spent 2026 quietly quitting the car business",
-      "description": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-shaped, cold-gas-thruster-equipped party trick with lots of impressive engineeri",
-      "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T12:00:00+00:00"
-    },
-    {
-      "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
-      "description": "Now-patched vulnerabilities potentially exposed WeChat’s 1.4 billion users to a remote attack that new research ties to the spyware firm Candiru.",
-      "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T12:00:00+00:00"
-    },
-    {
-      "title": "Ferrari want 'confident humility' from new team boss",
-      "description": "Ferrari chief executive officer Benedetto Vigna outlines the qualities he would want the next team principal to have.",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-17T11:55:07+00:00"
-    },
-    {
-      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
-      "description": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
-      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T11:45:00+00:00"
-    },
-    {
-      "title": "An Ancient Remedy for Fatigue and Depression Could Become Greenland’s First Medicinal Crop",
-      "description": "Researchers are exploring the potential of roseroot, an ancient medicinal plant that could offer new health and economic opportunities for Arctic communities. Roseroot has been used as a natural remedy for 2,000 years, and studies suggest the Arctic plant may help ease symptoms of depression. Today,",
-      "url": "https://scitechdaily.com/an-ancient-remedy-for-fatigue-and-depression-could-become-greenlands-first-medicinal-crop/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-17T11:38:11+00:00"
-    },
-    {
-      "title": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form",
-      "description": "The galaxy’s stars appear to be made up largely of light elements, upending the assumption that newer celestial bodies come together by relying on heavier atoms.",
-      "url": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T11:30:00+00:00"
-    },
-    {
-      "title": "Google is limiting Search results for users who aren’t signed in",
-      "description": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view more. The restrictions ",
-      "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T11:26:21+00:00"
-    },
-    {
-      "title": "Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think",
-      "description": "I’ve tested every version of the Dell XPS 13 and MacBook Air to see how they stack up.",
-      "url": "https://www.wired.com/story/dell-xps-13-vs-macbook-air/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T11:15:00+00:00"
-    },
-    {
-      "title": "Belgian FA considers legal action against Fifa over Balogun",
-      "description": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-17T11:05:43+00:00"
-    },
-    {
-      "title": "‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing",
-      "description": "Dune Messiah, described by Denis Villeneuve as the inspiration for his film, is terrible. Thankfully, Dune: Part Three fulfills the book’s promise better than author Frank Herbert ever could.",
-      "url": "https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T11:00:00+00:00"
-    },
-    {
-      "title": "Allianz Stadium to stage more events to boost revenue",
-      "description": "The RFU says the decision to bring additional non-sporting events to Allianz Stadium will bring \"meaningful benefits\" for both England rugby and the local area.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-17T10:52:11+00:00"
-    },
-    {
-      "title": "McIlroy goes close to hole-in-one with putter",
-      "description": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.",
-      "url": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-17T10:44:15+00:00"
-    },
-    {
-      "title": "A company has been hacked and my data has been stolen - what should I do?",
-      "description": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-17T10:07:16+00:00"
-    },
-    {
-      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-      "description": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T10:00:00+00:00"
-    },
-    {
-      "title": "I've always been called slow & now I know why - Joyce",
-      "description": "Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in \"hard mode\".",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-17T06:20:18+00:00"
-    },
-    {
-      "title": "Home Depot Promo Codes: 30% Off in December 2026",
-      "description": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
-      "url": "https://www.wired.com/story/home-depot-promo-code/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T06:00:00+00:00"
     },
     {
       "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
@@ -330,38 +426,6 @@
       "publishedAt": "2026-12-17T03:09:13+00:00"
     },
     {
-      "title": "A Tiny Crystal Breakthrough Could Unlock a New Generation of Semiconductors",
-      "description": "Scientists have found a way to make light sensors more reliable that could also help turn carbon dioxide into sustainable fuel. A li Consider bismuth oxyiodide, a member of an emerging family of semiconductors called chalcohalides. These materials can form crystals made up of layers so thin that sci",
-      "url": "https://scitechdaily.com/a-tiny-crystal-breakthrough-could-unlock-a-new-generation-of-semiconductors/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-17T00:41:40+00:00"
-    },
-    {
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-      "description": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-17T00:18:13+00:00"
-    },
-    {
-      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
-      "description": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-17T00:01:02+00:00"
-    },
-    {
-      "title": "New Experiment Exposes a Flaw in a 125-Year-Old Theory of Light",
-      "description": "A peculiar form of light that hugs metal surfaces has exposed a flaw in a 125-year-old formula, potentially solving a longstanding mystery in quantum physics. Bring two metal surfaces close enough together, and they can attract each other even if neither carries an electric charge. Physicists call t",
-      "url": "https://scitechdaily.com/new-experiment-exposes-a-flaw-in-a-125-year-old-theory-of-light/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-16T23:30:21+00:00"
-    },
-    {
       "title": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
       "description": "Ex-Fox News host is a defendant in ongoing lawsuit against network over its coverage of the 2020 presidential electionSmartmatic, which sued Fox Corporation in early 2021 over Fox News Channel’s coverage of the voting technology’s role in the 2020 presidential election, is doubling down on efforts t",
       "url": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
@@ -370,68 +434,12 @@
       "publishedAt": "2026-12-16T20:59:39+00:00"
     },
     {
-      "title": "Scientists Discover a Promising New Treatment Target for Cannabis Use Disorder",
-      "description": "The age at which someone first uses cannabis may be reflected in brain chemistry, with earlier use associated with greater changes in an enzyme involved in dopamine metabolism. Some people who regularly use cannabis experience stronger cravings than others. A brain imaging study from McGill Universi",
-      "url": "https://scitechdaily.com/scientists-discover-a-promising-new-treatment-target-for-cannabis-use-disorder/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-16T20:26:24+00:00"
-    },
-    {
-      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-      "description": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-16T19:46:55+00:00"
-    },
-    {
-      "title": "Could a Simple Walk Help Reset the Connection Between Your Heart and Brain?",
-      "description": "Could a brisk walk change how your heart and brain talk to each other? A stroke can injure the heart as well as the brain. More than half of stroke survivors develop some form of heart injury, and the connection runs both ways. About one in five people with coronary artery disease shows signs of [..",
-      "url": "https://scitechdaily.com/could-a-simple-walk-help-reset-the-connection-between-your-heart-and-brain/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-16T19:15:10+00:00"
-    },
-    {
       "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
       "description": "Investigators said the allegedly swiped trucks were loaded with merchandise and parked in truck yardsAuthorities in California have recovered an estimated $200m worth of stolen Nvidia computing chips after responding to reports of a stolen tractor-trailer near Los Angeles, investigators announced on",
       "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
       "source": "The Guardian",
       "category": "Business",
       "publishedAt": "2026-12-16T18:58:28+00:00"
-    },
-    {
-      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-      "description": "US tech firms found Russian recruiters using their AI and social media tools.",
-      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-16T18:47:34+00:00"
-    },
-    {
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "description": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-16T17:49:10+00:00"
-    },
-    {
-      "title": "NASA’s Roman Space Telescope Captures a Cosmic Collision 3 Billion Years in the Making",
-      "description": "NASA’s Nancy Grace Roman Space Telescope has captured a spectacular cosmic collision, revealing the chaotic aftermath of galaxies merging over billions of years. NASA’s Nancy Grace Roman Space Telescope has revealed the dramatic consequences of a galactic collision on the outskirts of the Fornax Clu",
-      "url": "https://scitechdaily.com/nasas-roman-space-telescope-captures-a-cosmic-collision-3-billion-years-in-the-making/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-16T16:07:15+00:00"
-    },
-    {
-      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-      "description": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-16T15:14:56+00:00"
     },
     {
       "title": "Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn",
@@ -456,22 +464,6 @@
       "source": "BBC Health",
       "category": "Science",
       "publishedAt": "2026-12-16T05:56:05+00:00"
-    },
-    {
-      "title": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
-      "description": "Strategy from new CEO Meg O’Neill seeks ‘almost double’ returns of existing investment to drive debt reduction planBP has pushed back its forecast for the global decline in oil and gas demand to 2035 as it set out plans to make bigger returns from fossil fuels even at low market prices.The company p",
-      "url": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-      "source": "The Guardian",
-      "category": "Business",
-      "publishedAt": "2026-12-15T19:02:17+00:00"
-    },
-    {
-      "title": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
-      "description": "The president will be interviewed for seven hours ‘on the record’ over a two-day period next monthAfter months of legal wrangling, attorney correspondence and court hearings, representatives for Donald Trump finally agreed to dates – from 19 January to 20 January – for the president to be deposed as",
-      "url": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
-      "source": "The Guardian",
-      "category": "Business",
-      "publishedAt": "2026-12-15T17:36:26+00:00"
     }
   ]
 }
