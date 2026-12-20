@@ -1,21 +1,197 @@
 {
-  "updatedAt": "2026-12-19T23:43:08.904906+00:00",
+  "updatedAt": "2026-12-20T14:55:36.510936+00:00",
   "articles": [
     {
-      "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
-      "description": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-19T22:30:48+00:00"
+      "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+      "description": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breachesIn 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports. These were AI-produced findings of cybersecurity vulnerabilities, just technica",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+      "source": "The Guardian",
+      "category": "Business",
+      "publishedAt": "2026-12-20T14:00:07+00:00"
     },
     {
-      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
-      "description": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "description": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limite",
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-20T14:00:00+00:00"
+    },
+    {
+      "title": "The US is supercharging car dependency",
+      "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday of",
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-20T13:00:00+00:00"
+    },
+    {
+      "title": "Scientists Find a New Clue to Parkinson’s Depression, Anxiety, and Memory Problems",
+      "description": "Parkinson’s disease affects far more than movement, but the biology behind its emotional and cognitive symptoms remains poorly understood. Abnormal protein deposits associated with Parkinson’s disease appear to accumulate in some of the same brain cells that show signs of molecular stress. Researche",
+      "url": "https://scitechdaily.com/scientists-find-a-new-clue-to-parkinsons-depression-anxiety-and-memory-problems/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-20T12:57:33+00:00"
+    },
+    {
+      "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+      "description": "We looked through the best AT&T iPhone deals to help you get your dream Apple smartphone.",
+      "url": "https://www.wired.com/story/best-atandt-iphone-deal/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-20T12:30:00+00:00"
+    },
+    {
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "description": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-20T12:05:36+00:00"
+    },
+    {
+      "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+      "description": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.",
+      "url": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-20T12:00:00+00:00"
+    },
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "description": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathemati",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-20T11:59:15+00:00"
+    },
+    {
+      "title": "Scientists Discover a Way To Reverse the Most Common Form of Heart Failure",
+      "description": "A previously unrecognized metabolic pathway that could hold the key to treating the most common form of heart failure. Scientists at UCLA have discovered a way to reverse the most common form of heart failure in animals by manipulating how the body processes an essential nutrient. The researchers su",
+      "url": "https://scitechdaily.com/scientists-discover-a-way-to-reverse-the-most-common-form-of-heart-failure/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-20T11:46:23+00:00"
+    },
+    {
+      "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+      "description": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.",
+      "url": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-20T11:30:00+00:00"
+    },
+    {
+      "title": "The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More",
+      "description": "Our favorite commuter, weekend, and travel backpacks are a clean 15 percent off, with fast and free holiday shipping too.",
+      "url": "https://www.wired.com/story/best-aer-deals-december-2026/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-20T11:15:00+00:00"
+    },
+    {
+      "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
+      "description": "We tried dozens of the best coffee subscriptions to find freshly roasted, delicious coffee for every taste.",
+      "url": "https://www.wired.com/story/best-coffee-subscription/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-20T11:06:00+00:00"
+    },
+    {
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "description": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-20T10:30:00+00:00"
+    },
+    {
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "description": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-20T09:37:08+00:00"
+    },
+    {
+      "title": "New Zealand declare to set up thrilling finish v Australia",
+      "description": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "category": "Sports",
-      "publishedAt": "2026-12-19T21:58:13+00:00"
+      "publishedAt": "2026-12-20T09:05:24+00:00"
+    },
+    {
+      "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+      "description": "Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-20T07:45:20+00:00"
+    },
+    {
+      "title": "Mysterious Dust Ring May Reveal How Earth-Like Planets Are Born",
+      "description": "A ring of cosmic dust may hold clues to how rocky worlds like Earth take shape, even before astronomers can see the planets themselves. A young star 370 light-years away may offer a glimpse of what our solar system looked like as Earth was forming. Known as PDS 70, the star lies in the constellation",
+      "url": "https://scitechdaily.com/mysterious-dust-ring-may-reveal-how-earth-like-planets-are-born/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-20T06:38:46+00:00"
+    },
+    {
+      "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+      "description": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-20T06:37:35+00:00"
+    },
+    {
+      "title": "Scientists Discover a Quantum Phenomenon That Challenges Our Understanding of Relativity",
+      "description": "A phenomenon in ultracold quantum matter raises intriguing questions about the origins of relativity and the fundamental rules governing our universe. Einstein’s theory of relativity may not always need to be written into the basic rules of a physical system. In computer simulations of an atomically",
+      "url": "https://scitechdaily.com/scientists-discover-a-quantum-phenomenon-that-challenges-our-understanding-of-relativity/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-20T06:03:44+00:00"
+    },
+    {
+      "title": "A Rare Cosmic Coincidence May Have Solved a 50-Year Solar Mystery",
+      "description": "A rare spacecraft alignment during a total solar eclipse has uncovered an unexpected source of energy driving the solar wind. Astronomers may have discovered a missing source of energy that helps launch the solar wind into space. Observations collected during the 2024 total solar eclipse suggest tha",
+      "url": "https://scitechdaily.com/a-rare-cosmic-coincidence-may-have-solved-a-50-year-solar-mystery/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-20T05:28:31+00:00"
+    },
+    {
+      "title": "Just 2 Minutes of Intense Daily Movement May Cut Dementia Risk by 28%",
+      "description": "Brief bursts of vigorous movement during everyday activities may offer surprising benefits for long-term brain health. Just a few minutes of vigorous movement scattered throughout the day may help protect the brain against dementia. Everyday activities such as climbing stairs, walking briskly, and c",
+      "url": "https://scitechdaily.com/just-2-minutes-of-intense-daily-movement-may-cut-dementia-risk-by-28/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-20T03:17:59+00:00"
+    },
+    {
+      "title": "A Tiny Structure Deep in the Brain May Be Key to Intelligent, Flexible Behavior",
+      "description": "Two brain signals detected in a study of 14 adults may help explain how we change plans without rethinking every detail. When volunteers in a Virginia Tech experiment got an answer wrong, they had to figure out whether they’d misread a clue or the researchers had quietly changed the rules. Brain sca",
+      "url": "https://scitechdaily.com/a-tiny-structure-deep-in-the-brain-may-be-key-to-intelligent-flexible-behavior/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-20T02:42:49+00:00"
+    },
+    {
+      "title": "Scientists Find a New Way To Relieve Knee Pain Without Major Surgery",
+      "description": "Scientists are uncovering a surprising connection between abnormal blood vessel growth and chronic knee pain. For some patients, knee replacement surgery fails to deliver its most important benefit: lasting relief from pain. Now, researchers have found that targeting abnormal blood vessels around th",
+      "url": "https://scitechdaily.com/scientists-find-a-new-way-to-relieve-knee-pain-without-major-surgery/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-20T02:07:21+00:00"
+    },
+    {
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "description": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-20T00:40:33+00:00"
     },
     {
       "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
@@ -66,14 +242,6 @@
       "publishedAt": "2026-12-19T20:00:18+00:00"
     },
     {
-      "title": "Brook defended after ugly dismissal in first Test",
-      "description": "Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-19T18:09:04+00:00"
-    },
-    {
       "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
       "description": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, ",
       "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
@@ -114,14 +282,6 @@
       "publishedAt": "2026-12-19T14:00:00+00:00"
     },
     {
-      "title": "Our favorite Installer things of 2026",
-      "description": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone ",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-19T13:00:00+00:00"
-    },
-    {
       "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
       "description": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
       "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
@@ -146,60 +306,12 @@
       "publishedAt": "2026-12-19T12:15:32+00:00"
     },
     {
-      "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
-      "description": "Start gaming, reading, and texting on the move while using these new features baked into Android and iOS.",
-      "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-19T12:00:00+00:00"
-    },
-    {
-      "title": "Best AT&T Plan (2026): From Value to Elite",
-      "description": "We explain all the options and highlight the best AT&T plans for different folks.",
-      "url": "https://www.wired.com/story/best-atandt-plan/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-19T11:30:00+00:00"
-    },
-    {
-      "title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
-      "description": "Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.",
-      "url": "https://www.wired.com/story/best-sonos-deals-december-2026/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-19T11:00:00+00:00"
-    },
-    {
-      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-      "description": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-19T11:00:00+00:00"
-    },
-    {
       "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
       "description": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
       "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Health",
       "category": "Science",
       "publishedAt": "2026-12-19T10:21:20+00:00"
-    },
-    {
-      "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
-      "description": "The results don’t fit with a long-standing central theory of cosmology. “It’s certainly enough to make you either uncomfortable or excited,” one expert said.",
-      "url": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-19T10:00:00+00:00"
-    },
-    {
-      "title": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
-      "description": "I turned down a review unit at CES. Three months later, a broken leg gave me a crash course in smart wheelchairs—and accessibility.",
-      "url": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-19T10:00:00+00:00"
     },
     {
       "title": "'My vape is always in my hand'",
@@ -210,44 +322,12 @@
       "publishedAt": "2026-12-19T06:26:25+00:00"
     },
     {
-      "title": "Two New Millipede Species Help Solve a Longstanding Evolutionary Mystery",
-      "description": "Scientists have discovered two previously unknown millipede species in southwestern China, expanding the known geographic range of a poorly studied lineage. Two millipede species discovered in the mountains of southwestern China are helping scientists resolve a longstanding disagreement about how th",
-      "url": "https://scitechdaily.com/two-new-millipede-species-help-solve-a-longstanding-evolutionary-mystery/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-19T02:05:26+00:00"
-    },
-    {
-      "title": "This 100-Million-Year-Old Crocodile Relative Was Nothing Like Today’s Crocs",
-      "description": "Fossils from Idaho offer a rare glimpse into the evolutionary history of crocodiles, revealing a prehistoric world in which their relatives led remarkably different lives. For years, paleontologists L.J. Krumenacker and Randall Irmis had been studying the remains of a giant crocodile relative from s",
-      "url": "https://scitechdaily.com/this-100-million-year-old-crocodile-relative-was-nothing-like-todays-crocs/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-19T00:54:19+00:00"
-    },
-    {
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "description": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacke",
-      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-18T23:47:42+00:00"
-    },
-    {
       "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
       "description": "During recycling, the carbon dioxide gets captured into a mineral.",
       "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
       "source": "Ars Technica",
       "category": "Technology",
       "publishedAt": "2026-12-18T23:23:02+00:00"
-    },
-    {
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "description": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initi",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-18T23:04:08+00:00"
     },
     {
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -282,148 +362,12 @@
       "publishedAt": "2026-12-18T20:48:59+00:00"
     },
     {
-      "title": "NASA’s PUNCH Mission Reveals the First 3D Images of the Sun’s Invisible Wind",
-      "description": "A three-dimensional view of the solar wind could help scientists predict when storms from the Sun might endanger astronauts and spacecraft. Every four minutes, NASA’s PUNCH satellites photograph the solar wind across the inner solar system, picking up a glimmer of sunlight a thousand times fainter t",
-      "url": "https://scitechdaily.com/nasas-punch-mission-reveals-the-first-3d-images-of-the-suns-invisible-wind/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-18T20:28:35+00:00"
-    },
-    {
-      "title": "Foxfire is the key to this wooden necklace's green glow",
-      "description": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
-      "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-18T19:40:03+00:00"
-    },
-    {
-      "title": "Mysterious Black Hole Signal Is Real – but It’s Not What Scientists Expected",
-      "description": "Astronomers have confirmed the existence of a faint gravitational wave hidden within the aftermath of black hole collisions. A fleeting signal buried in the gravitational waves produced by colliding black holes could help physicists put Einstein’s theory of gravity to more precise tests. However, ne",
-      "url": "https://scitechdaily.com/mysterious-black-hole-signal-is-real-but-its-not-what-scientists-expected/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-18T19:17:42+00:00"
-    },
-    {
       "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "description": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Business",
       "publishedAt": "2026-12-18T16:25:48+00:00"
-    },
-    {
-      "title": "Naturally Occurring Compound Found in Many Common Foods May Counteract Stress-Driven Cancer Growth",
-      "description": "A naturally occurring compound found in many common foods may counteract the tumor-promoting effects of chronic stress, according to new preclinical research. Scientists have discovered how depression may help breast cancer grow and spread, uncovering a surprising connection between stress hormones ",
-      "url": "https://scitechdaily.com/naturally-occurring-compound-found-in-many-common-foods-may-counteract-stress-driven-cancer-growth/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-18T16:14:55+00:00"
-    },
-    {
-      "title": "Two Common Types of Diabetes Drugs Linked to Lower Risk of Parkinson’s Disease",
-      "description": "A study of Medicare records links two common types of diabetes medication to a lower risk of Parkinson’s in older adults with a REM sleep disorder. By the time Parkinson’s disease causes a noticeable tremor, muscle stiffness, or a slowing of movement, it has already done considerable damage to nerve",
-      "url": "https://scitechdaily.com/two-common-types-of-diabetes-drugs-linked-to-lower-risk-of-parkinsons-disease/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-18T15:03:58+00:00"
-    },
-    {
-      "title": "Britain’s Forgotten Rainforests Could Hold the Secret to Fighting Extreme Flooding",
-      "description": "Restoring Britain’s temperate rainforests could provide a powerful natural defense against flooding. In the first UK study of its kind, researchers at the University of Leeds found that fully restoring these rare ecosystems could reduce downstream flood peaks by as much as 40%. Temperate rainforests",
-      "url": "https://scitechdaily.com/britains-forgotten-rainforests-could-hold-the-secret-to-fighting-extreme-flooding/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-18T12:36:53+00:00"
-    },
-    {
-      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-      "description": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-18T12:20:42+00:00"
-    },
-    {
-      "title": "A Giant Supervolcano Is Hiding Hundreds of Cubic Kilometers of Magma",
-      "description": "A new way to estimate hidden magma could help scientists assess eruption risks worldwide, starting with one of Earth’s largest supervolcanoes. Toba, one of Earth’s largest supervolcanoes, last erupted around 75,000 years ago, forcing 5,000 cubic kilometers (about 1,200 cubic miles) of magma to the s",
-      "url": "https://scitechdaily.com/a-giant-supervolcano-is-hiding-hundreds-of-cubic-kilometers-of-magma/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-18T11:25:49+00:00"
-    },
-    {
-      "title": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
-      "description": "The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the USEver since the midterm elections, Lina Khan has been fielding calls from newly elected officials around the US who are asking for her advice.Her tenure as cha",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
-      "source": "The Guardian",
-      "category": "Business",
-      "publishedAt": "2026-12-18T11:00:05+00:00"
-    },
-    {
-      "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-      "description": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-18T10:28:56+00:00"
-    },
-    {
-      "title": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
-      "description": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Health",
-      "category": "Science",
-      "publishedAt": "2026-12-18T10:22:03+00:00"
-    },
-    {
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "description": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-18T08:12:12+00:00"
-    },
-    {
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "description": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-18T07:48:21+00:00"
-    },
-    {
-      "title": "California passes historic ban on some artificial stone products amid lung disease crisis",
-      "description": "State grappling with dramatic increase in cases of silicosis among mostly Latino workers installing countertopsCalifornia occupational health officials have approved a first-in-the-nation ban on the fabrication of certain artificial stone products as the state faces a worsening public health crisis ",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
-      "source": "The Guardian",
-      "category": "Business",
-      "publishedAt": "2026-12-18T01:28:32+00:00"
-    },
-    {
-      "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-      "description": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-18T00:42:47+00:00"
-    },
-    {
-      "title": "Amazon versus Walmart – the race for faster delivery",
-      "description": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-18T00:02:50+00:00"
-    },
-    {
-      "title": "Why some cyclists run red lights - and what could stop them",
-      "description": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-18T00:01:55+00:00"
     }
   ]
 }
