@@ -1,10 +1,242 @@
 {
-  "updatedAt": "2026-12-21T18:18:54.325597+00:00",
+  "updatedAt": "2026-12-22T02:32:25.966470+00:00",
   "articles": [
     {
-      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance.",
-      "description": "At Turning Point USA's annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
-      "url": "https://www.wired.com/story/young-republicans-booed-jd-vance-and-cheered-on-a-new-young-rival-at-kirkapalooza/",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "description": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-22T01:59:48+00:00"
+    },
+    {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "description": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-22T01:35:15+00:00"
+    },
+    {
+      "title": "Water Defies Expectations Under Extreme Pressure, Then Freezes Almost Instantly",
+      "description": "Under extreme pressure, water can remain liquid far beyond its previously assumed freezing limit before rapidly transforming into an exotic form of ice. Water can resist freezing under far greater pressures than previously thought, provided it is compressed quickly enough. New simulations reveal tha",
+      "url": "https://scitechdaily.com/water-defies-expectations-under-extreme-pressure-then-freezes-almost-instantly/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-22T01:06:06+00:00"
+    },
+    {
+      "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+      "description": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "category": "Science",
+      "publishedAt": "2026-12-22T00:08:36+00:00"
+    },
+    {
+      "title": "One rushed and one overturned - Aston Villa's red card chaos",
+      "description": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-22T00:06:14+00:00"
+    },
+    {
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "description": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-22T00:01:13+00:00"
+    },
+    {
+      "title": "Who has made Troy's Premier League team of the week?",
+      "description": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-21T23:59:48+00:00"
+    },
+    {
+      "title": "James Webb Detects Bizarre Planetary Behavior Never Seen Before",
+      "description": "A planetary nursery 1,000 light-years away is offering astronomers a rare glimpse into what the planets and moons of our own solar system might have looked like billions of years ago. Astronomers may be getting their first look at what planets like Jupiter were like in their infancy. Using the James",
+      "url": "https://scitechdaily.com/james-webb-detects-bizarre-planetary-behavior-never-seen-before/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-21T23:55:02+00:00"
+    },
+    {
+      "title": "Self, 17, wins thriller but Aspinall out of Worlds",
+      "description": "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-21T23:15:30+00:00"
+    },
+    {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "description": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Ch",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-21T23:05:26+00:00"
+    },
+    {
+      "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+      "description": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-21T22:52:40+00:00"
+    },
+    {
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-21T22:46:57+00:00"
+    },
+    {
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "description": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vot",
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-21T22:37:01+00:00"
+    },
+    {
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "description": "A clever workaround strips AI summaries while preserving useful search tools.",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-21T22:11:56+00:00"
+    },
+    {
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "description": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-21T21:52:38+00:00"
+    },
+    {
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "description": "Developers are turning free data export into shareable cards.",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-21T21:44:38+00:00"
+    },
+    {
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "description": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux ",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-21T21:42:20+00:00"
+    },
+    {
+      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+      "description": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-21T21:31:05+00:00"
+    },
+    {
+      "title": "Man City appeal hearing concludes with outcome expected in January",
+      "description": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-21T21:09:37+00:00"
+    },
+    {
+      "title": "When AI can outthink us, what still makes humans special?",
+      "description": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-21T21:08:03+00:00"
+    },
+    {
+      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "description": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where t",
+      "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-21T20:50:41+00:00"
+    },
+    {
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "description": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-21T20:46:23+00:00"
+    },
+    {
+      "title": "Tiny 270-Million-Year-Old Skull Rewrites the History of Reptile Hearing",
+      "description": "A skull the size of a strawberry suggests the modern reptile ear began evolving 25 million years earlier than scientists thought. More than 270 million years ago, a little movement in a single ear bone may have allowed Araeoscelis to hear sounds its ancestors couldn’t. The fossilized skull of this s",
+      "url": "https://scitechdaily.com/tiny-270-million-year-old-skull-rewrites-the-history-of-reptile-hearing/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-21T20:45:40+00:00"
+    },
+    {
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "description": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-21T20:29:59+00:00"
+    },
+    {
+      "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
+      "description": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
+      "url": "https://www.wired.com/story/best-tech-gifts-2026/",
+      "source": "Wired",
+      "category": "Technology",
+      "publishedAt": "2026-12-21T20:15:00+00:00"
+    },
+    {
+      "title": "This Tiny Elephant Relative May Be a Species Science Overlooked for 130 Years",
+      "description": "A small, elusive relative of elephants may have a more distinct evolutionary history than previously thought. Fewer than 200 Zanzibar tree hyraxes are estimated to survive on Unguja, the largest island in the Zanzibar archipelago. Now, research led by the University of Helsinki suggests that these r",
+      "url": "https://scitechdaily.com/this-tiny-elephant-relative-may-be-a-species-science-overlooked-for-130-years/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-21T19:34:42+00:00"
+    },
+    {
+      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+      "description": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
+      "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-21T19:11:18+00:00"
+    },
+    {
+      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+      "description": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-21T19:08:04+00:00"
+    },
+    {
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "description": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping w",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-21T19:00:00+00:00"
+    },
+    {
+      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+      "description": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
+      "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
       "source": "Wired",
       "category": "Technology",
       "publishedAt": "2026-12-21T18:11:26+00:00"
@@ -18,84 +250,12 @@
       "publishedAt": "2026-12-21T17:57:29+00:00"
     },
     {
-      "title": "Wetzel: Be careful what you wish for. The PCSA could make this electric CFP a thing of the past",
-      "description": "It was hard to ignore the juxtaposition of thrilling CFP games and transient QBs with the need to \"protect\" college sports.",
-      "url": "https://www.espn.com/college-football/story/_/id/50842814/protect-college-sports-playoff-fun-games",
-      "source": "ESPN",
-      "category": "Sports",
-      "publishedAt": "2026-12-21T17:55:19+00:00"
-    },
-    {
-      "title": "Court TV: Lakers might mount legal challenge amid RSN's possible closure",
-      "description": "The Lakers might be considering a legal challenge against its regional sports network, which could be shuttered by its parent company at the end of December.",
-      "url": "https://www.espn.com/nba/story/_/id/50849289/lakers-mount-legal-challenge-amid-rsn-possible-closure",
-      "source": "ESPN",
-      "category": "Sports",
-      "publishedAt": "2026-12-21T17:40:15+00:00"
-    },
-    {
-      "title": "Frustrated Warren says Steelers lacking game plan, culture after tie vs. Ravens",
-      "description": "Jaylen Warren said the Steelers were missing a game plan and culture after their unsettling tie Sunday against the Ravens.",
-      "url": "https://www.espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture",
-      "source": "ESPN",
-      "category": "Sports",
-      "publishedAt": "2026-12-21T17:40:15+00:00"
-    },
-    {
-      "title": "Rams hopeful Adams can play vs. Seahawks with WR returning to practice",
-      "description": "Rams WR Davante Adams will return to practice this week with the \"hope that he's going to maybe be able to play on Friday\" against the Seahawks.",
-      "url": "https://www.espn.com/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week",
-      "source": "ESPN",
-      "category": "Sports",
-      "publishedAt": "2026-12-21T17:40:15+00:00"
-    },
-    {
-      "title": "Kentucky hits No. 5 in AP women's basketball poll for first time in 13 years",
-      "description": "Kentucky hit No. 5 in the AP Top 25 women's basketball poll for the first time in 13 years, while the top four teams stayed the same with South Carolina at No. 1.",
-      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50849312/kentucky-no-5-ap-women-poll-1st-13-years",
-      "source": "ESPN",
-      "category": "Sports",
-      "publishedAt": "2026-12-21T17:40:15+00:00"
-    },
-    {
-      "title": "NBPA's VanVleet defends Trent, warns NBA of 'slippery slope'",
-      "description": "NBPA president Fred VanVleet defended Gary Trent Jr. following the league's decision to amend his contract, calling the punishment a \"slippery slope.\"",
-      "url": "https://www.espn.com/nba/story/_/id/50844955/nbpa-vanvleet-defends-trent-warns-nba-slippery-slope",
-      "source": "ESPN",
-      "category": "Sports",
-      "publishedAt": "2026-12-21T17:40:15+00:00"
-    },
-    {
-      "title": "'A perfect fit': Roberto Martínez named USMNT coach after Pochettino exit",
-      "description": "Former Belgium and Portugal manager Roberto Martínez was appointed USMNT head coach on Monday for the 2030 World Cup cycle.",
-      "url": "https://www.espn.com/soccer/story/_/id/50844220/roberto-martinez-named-usa-coach-pochettino",
-      "source": "ESPN",
-      "category": "Sports",
-      "publishedAt": "2026-12-21T17:40:15+00:00"
-    },
-    {
       "title": "Coinbase customers’ identity verification data was exposed in a data breach",
       "description": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The c",
       "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
       "source": "The Verge",
       "category": "Technology",
       "publishedAt": "2026-12-21T17:22:16+00:00"
-    },
-    {
-      "title": "Pizza delivery driver Gawlas makes slice of darts history",
-      "description": "Part-time pizza delivery driver Adam Gawlas makes history as he becomes the first player from the Czech Republic to reach the third round of the PDC World Championship.",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-21T17:18:26+00:00"
-    },
-    {
-      "title": "Now that the Protect College Sports Act has passed, what does it actually do?",
-      "description": "The landmark bill is headed to the president's desk, but what's actually in it? And how will it change things?",
-      "url": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
-      "source": "ESPN",
-      "category": "Sports",
-      "publishedAt": "2026-12-21T17:10:16+00:00"
     },
     {
       "title": "We may have spotted a cluster of the Universe's first stars",
@@ -122,28 +282,12 @@
       "publishedAt": "2026-12-21T16:23:31+00:00"
     },
     {
-      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
-      "description": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
-      "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-21T16:00:33+00:00"
-    },
-    {
       "title": "'She's world-class' - Greaves' stock continues to rise",
       "description": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
       "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "category": "Sports",
       "publishedAt": "2026-12-21T15:59:04+00:00"
-    },
-    {
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "description": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-21T15:54:41+00:00"
     },
     {
       "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
@@ -154,52 +298,12 @@
       "publishedAt": "2026-12-21T15:45:26+00:00"
     },
     {
-      "title": "The AirPods Max 2 are still down to their lowest price",
-      "description": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still s",
-      "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-21T15:42:24+00:00"
-    },
-    {
-      "title": "Stokes named Kolkata Knight Riders captain",
-      "description": "Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-21T15:34:29+00:00"
-    },
-    {
-      "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
-      "description": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
-      "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-21T15:19:10+00:00"
-    },
-    {
       "title": "Scientists Reveal Why Hard Cheese May Not Be As Unhealthy as We Thought",
       "description": "A sweeping review of more than 50 scientific studies challenges conventional assumptions about hard cheese and heart health. Hard cheese is rich in saturated fat and sodium, two dietary components commonly associated with cardiovascular problems. Yet a comprehensive review of more than 50 scientific",
       "url": "https://scitechdaily.com/scientists-reveal-why-hard-cheese-may-not-be-as-unhealthy-as-we-thought/",
       "source": "SciTechDaily",
       "category": "Science",
       "publishedAt": "2026-12-21T15:13:02+00:00"
-    },
-    {
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "description": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel&#8217;s show about big ideas and other problems. I&#8217;m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, ",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-21T15:00:00+00:00"
-    },
-    {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-21T14:53:39+00:00"
     },
     {
       "title": "Why a very early Alzheimer's jab trial is showing promise",
@@ -210,36 +314,12 @@
       "publishedAt": "2026-12-21T14:44:25+00:00"
     },
     {
-      "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-      "description": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life.",
-      "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-21T14:41:07+00:00"
-    },
-    {
       "title": "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
       "description": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "category": "Sports",
       "publishedAt": "2026-12-21T14:14:15+00:00"
-    },
-    {
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "description": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platf",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-21T14:00:00+00:00"
-    },
-    {
-      "title": "Wimbledon expansion plans survive legal challenge",
-      "description": "The All England Club wants to build 38 new tennis courts and an 8,000-seat stadium in Wimbledon.",
-      "url": "https://www.bbc.co.uk/news/articles/c5744lry7g0po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-21T13:16:04+00:00"
     },
     {
       "title": "DNA From Eyeless Crustaceans Challenges a Major Evolutionary Origin Story",
@@ -250,22 +330,6 @@
       "publishedAt": "2026-12-21T12:43:12+00:00"
     },
     {
-      "title": "England assistant Barry on Ipswich job shortlist",
-      "description": "England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-21T12:35:27+00:00"
-    },
-    {
-      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "description": "Big AI questions loom for 2027 after Americans beat back data centers.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-21T12:00:51+00:00"
-    },
-    {
       "title": "'People expected us to get smashed' - Atkinson on 'huge' win",
       "description": "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
       "url": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo?at_medium=RSS&at_campaign=rss",
@@ -274,28 +338,12 @@
       "publishedAt": "2026-12-21T12:00:06+00:00"
     },
     {
-      "title": "When we look at AI all we see is ourselves",
-      "description": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang ",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-21T12:00:00+00:00"
-    },
-    {
       "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
       "description": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
       "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
       "source": "Wired",
       "category": "Technology",
       "publishedAt": "2026-12-21T12:00:00+00:00"
-    },
-    {
-      "title": "We’re getting a Halo movie and Warcraft TV series",
-      "description": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently known about \"the first-ever Halo feature film\" announced by Xbox on Friday, but Skydance",
-      "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-21T11:53:59+00:00"
     },
     {
       "title": "Best Smart Chess Boards (2026): Chessnut, Millennium, and More",
@@ -330,52 +378,12 @@
       "publishedAt": "2026-12-21T11:28:45+00:00"
     },
     {
-      "title": "Rich People Can’t Buy Elections Like They Used To",
-      "description": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
-      "url": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-21T11:00:00+00:00"
-    },
-    {
-      "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
-      "description": "Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.",
-      "url": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/",
-      "source": "Wired",
-      "category": "Technology",
-      "publishedAt": "2026-12-21T11:00:00+00:00"
-    },
-    {
       "title": "Why People Hate Data Centers This Time Around",
       "description": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
       "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
       "source": "Wired",
       "category": "Technology",
       "publishedAt": "2026-12-21T11:00:00+00:00"
-    },
-    {
-      "title": "South East Water shareholders exploring possible sale",
-      "description": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
-      "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-21T10:50:14+00:00"
-    },
-    {
-      "title": "Tottenham agree to sell Richarlison to Trabzonspor",
-      "description": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-21T10:44:59+00:00"
-    },
-    {
-      "title": "Controversial park homes fee could be scrapped",
-      "description": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
-      "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-21T05:59:06+00:00"
     },
     {
       "title": "China detains 60 people in diseased pork scandal",
@@ -386,28 +394,12 @@
       "publishedAt": "2026-12-21T05:06:46+00:00"
     },
     {
-      "title": "Ancient Bread Technology Discovered in the Amazon Rainforest",
-      "description": "Bread may have been invented more than once, and one clue comes from the Amazon, where some researchers mistook Indigenous breads for fungi. In the heart of the Amazon rainforest, Indigenous communities used starchy roots and tubers to make a kind of bread that fermented underground. Once they burie",
-      "url": "https://scitechdaily.com/ancient-bread-technology-discovered-in-the-amazon-rainforest/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-21T01:42:52+00:00"
-    },
-    {
       "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
       "description": "From keeping labels intact to avoiding online scammers, experts share their tips.",
       "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "Business",
       "publishedAt": "2026-12-21T00:43:14+00:00"
-    },
-    {
-      "title": "Scientists Discover First New U.S. Land Mammal Since 1938",
-      "description": "The discovery of a tiny shrew in Colorado suggests that even some of America’s most familiar landscapes may still harbor mammals unknown to science. Mammals are among the best-studied animals on Earth, yet one of the smallest has only recently come to light in the mountains of southwestern Colorado.",
-      "url": "https://scitechdaily.com/scientists-discover-first-new-u-s-land-mammal-since-1938/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-21T00:31:44+00:00"
     },
     {
       "title": "We're optimistic about the new Spanish government",
@@ -426,22 +418,6 @@
       "publishedAt": "2026-12-21T00:19:42+00:00"
     },
     {
-      "title": "Movement Sends a Powerful Signal to Immune Cells Inside the Knee",
-      "description": "Scientists have uncovered a connection between everyday movement and the way the immune system protects the knee from inflammation. If your knees have started to ache with age, you may wonder whether staying active helps your joints or wears them down. A study published in Immunity suggests that pre",
-      "url": "https://scitechdaily.com/movement-sends-a-powerful-signal-to-immune-cells-inside-the-knee/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-20T22:26:20+00:00"
-    },
-    {
-      "title": "Could Eating Blueberries Every Day Help Older Adults With Depression?",
-      "description": "A new pilot study suggests that a blueberry-based dietary intervention may be feasible for older adults experiencing mild depression and low physical activity. Could eating blueberries every day offer a practical way to address some of the mental and physical health challenges associated with aging?",
-      "url": "https://scitechdaily.com/could-eating-blueberries-every-day-help-older-adults-with-depression/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-20T21:51:21+00:00"
-    },
-    {
       "title": "'Dunesday' helps smash US box office record with $465m weekend",
       "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
       "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
@@ -456,30 +432,6 @@
       "source": "The Guardian",
       "category": "Business",
       "publishedAt": "2026-12-20T14:00:07+00:00"
-    },
-    {
-      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-      "description": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
-      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-20T12:05:36+00:00"
-    },
-    {
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "description": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-20T00:40:33+00:00"
-    },
-    {
-      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-      "description": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides' arc.",
-      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-19T21:46:30+00:00"
     }
   ]
 }
