@@ -1,6 +1,134 @@
 {
-  "updatedAt": "2026-12-29T16:50:53.305895+00:00",
+  "updatedAt": "2026-12-30T01:45:38.608857+00:00",
   "articles": [
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "publishedAt": "2026-12-30T01:21:01+00:00"
+    },
+    {
+      "title": "“Twisted” Light Has Puzzled Scientists for Decades – Now They Have Solved the Mystery",
+      "description": "Scientists have created artificial molecules using trapped ions to explore a mysterious property of light. Physicists at the University of California, Berkeley, have solved a decades-old mystery involving twisted light, an unusual form of light that travels with a corkscrew-shaped wavefront. Their f",
+      "url": "https://scitechdaily.com/twisted-light-has-puzzled-scientists-for-decades-now-they-have-solved-the-mystery/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-30T00:42:55+00:00"
+    },
+    {
+      "title": "Cross ends Greaves' dream run as Littler marches on",
+      "description": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-29T23:45:50+00:00"
+    },
+    {
+      "title": "A White Dwarf Is Devouring an Object 43 Times More Massive Than Jupiter",
+      "description": "An object 43 times as massive as Jupiter offers the first strong evidence that some white dwarfs feed on companions that began life as brown dwarfs. In July 2019, amateur astronomer Hideo Nishimura spotted an outburst that made a system called V3101 Cyg shine nearly 10,000 times as brightly as usual",
+      "url": "https://scitechdaily.com/a-white-dwarf-is-devouring-an-object-43-times-more-massive-than-jupiter/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-29T23:31:43+00:00"
+    },
+    {
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "description": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf ",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-29T23:24:45+00:00"
+    },
+    {
+      "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+      "description": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-29T23:23:18+00:00"
+    },
+    {
+      "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+      "description": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-29T23:12:26+00:00"
+    },
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "description": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-29T22:44:41+00:00"
+    },
+    {
+      "title": "Arsenal must use 'special talent' Dowman - Arteta",
+      "description": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-29T22:31:51+00:00"
+    },
+    {
+      "title": "Five star Leeds thrash Hull to move into top four",
+      "description": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-29T22:29:08+00:00"
+    },
+    {
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "description": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-29T20:41:40+00:00"
+    },
+    {
+      "title": "Thousands of Sharks Are Vanishing From South Florida’s Winter Waters",
+      "description": "Even small changes in ocean temperature could transform where marine predators live and how often humans encounter them, as a decade of shark research suggests. For thousands of blacktip sharks, the waters off southeast Florida have long been a winter home. Each year, the animals migrate south and g",
+      "url": "https://scitechdaily.com/thousands-of-sharks-are-vanishing-from-south-floridas-winter-waters/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-29T20:28:32+00:00"
+    },
+    {
+      "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
+      "description": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-29T20:00:14+00:00"
+    },
+    {
+      "title": "A Hidden Brain Mechanism May Explain How We Mentally Navigate the World",
+      "description": "When a moving target suddenly changes course, a rat’s brain can zero in on its new location before it even turns its head. Researchers at the Norwegian University of Science and Technology found that grid cells, neurons that help rats navigate, can rapidly shift which part of the animal’s surroundin",
+      "url": "https://scitechdaily.com/a-hidden-brain-mechanism-may-explain-how-we-mentally-navigate-the-world/",
+      "source": "SciTechDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-29T19:17:39+00:00"
+    },
+    {
+      "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
+      "description": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-29T19:13:29+00:00"
+    },
+    {
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "description": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-29T18:10:01+00:00"
+    },
     {
       "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
       "description": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at Best Buy. Other colors are also on sale for ",
@@ -42,22 +170,6 @@
       "publishedAt": "2026-12-29T15:02:23+00:00"
     },
     {
-      "title": "Fleming 'learning a lot' from 'different' Brook",
-      "description": "England head coach Stephen Fleming reflects on Harry Brook's batting approach after the 191-run thrashing in the second Test at Centurion.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-29T14:35:57+00:00"
-    },
-    {
-      "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
-      "description": "Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-29T14:17:07+00:00"
-    },
-    {
       "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
       "description": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released one in some time. The buttons, joysticks, and trigge",
       "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
@@ -90,14 +202,6 @@
       "publishedAt": "2026-12-29T13:57:14+00:00"
     },
     {
-      "title": "England crumble to huge defeat in second Test",
-      "description": "England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-29T13:15:53+00:00"
-    },
-    {
       "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
       "description": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
       "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
@@ -109,14 +213,6 @@
       "title": "Claude’s office suite is a logical step toward workplace slopification",
       "description": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-29T13:00:00+00:00"
-    },
-    {
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "description": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data center",
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
       "source": "The Verge",
       "category": "Technology",
       "publishedAt": "2026-12-29T13:00:00+00:00"
@@ -138,14 +234,6 @@
       "publishedAt": "2026-12-29T12:00:15+00:00"
     },
     {
-      "title": "The movies we couldn’t stop talking about in 2026",
-      "description": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, people seemed to show up in droves for less",
-      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-29T12:00:00+00:00"
-    },
-    {
       "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
       "description": "I've reviewed multiple versions of the XPS 13 and Surface Laptop, and they repeatedly are at the top of my list for recommendations. Here’s how these two excellent laptops compare.",
       "url": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop/",
@@ -160,14 +248,6 @@
       "source": "Wired",
       "category": "Technology",
       "publishedAt": "2026-12-29T12:00:00+00:00"
-    },
-    {
-      "title": "Pogba urges legends to stop 'killing' Man Utd in media",
-      "description": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-29T11:39:58+00:00"
     },
     {
       "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
@@ -194,17 +274,17 @@
       "publishedAt": "2026-12-29T11:01:00+00:00"
     },
     {
-      "title": "Getting Government Contracts Is the New Government Efficiency",
-      "description": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
-      "url": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+      "title": "Get Ready for AI in Your Brain",
+      "description": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
       "source": "Wired",
       "category": "Technology",
       "publishedAt": "2026-12-29T11:00:00+00:00"
     },
     {
-      "title": "Get Ready for AI in Your Brain",
-      "description": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "title": "Getting Government Contracts Is the New Government Efficiency",
+      "description": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
+      "url": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
       "source": "Wired",
       "category": "Technology",
       "publishedAt": "2026-12-29T11:00:00+00:00"
@@ -218,14 +298,6 @@
       "publishedAt": "2026-12-29T10:30:00+00:00"
     },
     {
-      "title": "Konate on Liverpool exit and wanting to become best in the world",
-      "description": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-29T10:11:39+00:00"
-    },
-    {
       "title": "The Worst Hacks of 2026",
       "description": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
       "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
@@ -234,60 +306,12 @@
       "publishedAt": "2026-12-29T10:00:00+00:00"
     },
     {
-      "title": "Australian rules player Impey dies in boat accident",
-      "description": "Australian Football League star Jarman Impey dies at the age of 31 after a boating accident in northern Victoria.",
-      "url": "https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-29T09:48:37+00:00"
-    },
-    {
-      "title": "The potential striker signings that could save a club's season",
-      "description": "BBC Sport looks at some of the strikers who could be available this January.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-29T08:21:46+00:00"
-    },
-    {
-      "title": "Scientists Just Found a Clever New Way To Make Things Glow in the Dark",
-      "description": "Scientists have discovered how to engineer more efficient, long-lasting glow-in-the-dark materials without relying on rare earth elements. When the lights suddenly go out during an emergency, glow-in-the-dark signs can save lives by guiding people toward safety. Most of these signs rely on inorganic",
-      "url": "https://scitechdaily.com/scientists-just-found-a-clever-new-way-to-make-things-glow-in-the-dark/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-29T05:04:31+00:00"
-    },
-    {
-      "title": "A Glimmer of Light From Earth Could Help NASA Find Another Habitable World",
-      "description": "NASA scientists have tested a promising technique for identifying potentially habitable worlds by observing Earth as if it were a distant exoplanet. Future space telescopes searching for habitable planets may see little more than isolated points of light. Yet hidden within that faint glow could be e",
-      "url": "https://scitechdaily.com/a-glimmer-of-light-from-earth-could-help-nasa-find-another-habitable-world/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-29T03:53:15+00:00"
-    },
-    {
       "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
       "description": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
       "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Health",
       "category": "Science",
       "publishedAt": "2026-12-29T03:21:17+00:00"
-    },
-    {
-      "title": "Breakthrough Drug Targets the Harmful Protein Behind a Devastating Genetic Disease",
-      "description": "Scientists have developed an experimental drug that could protect against organ damage caused by a rare, devastating genetic disorder. An experimental drug that selectively destroys a harmful protein has prevented liver damage in mice with a rare, fatal genetic disorder. Rather than attempting to co",
-      "url": "https://scitechdaily.com/breakthrough-drug-targets-the-harmful-protein-behind-a-devastating-genetic-disease/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-29T01:22:15+00:00"
-    },
-    {
-      "title": "A Newly Discovered Cell Type Could Help Explain Why Metabolism Slows With Age",
-      "description": "Researchers have uncovered an unexpected change in how the body replenishes its calorie-burning brown fat throughout life. Brown fat, a specialized tissue that burns calories to generate heat, relies on a previously unknown population of cells to sustain itself during adulthood. Scientists have disc",
-      "url": "https://scitechdaily.com/a-newly-discovered-cell-type-could-help-explain-why-metabolism-slows-with-age/",
-      "source": "SciTechDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-29T00:11:58+00:00"
     },
     {
       "title": "Trump's attempts to prop up coal aren't working",
@@ -320,22 +344,6 @@
       "source": "Ars Technica",
       "category": "Technology",
       "publishedAt": "2026-12-28T15:13:05+00:00"
-    },
-    {
-      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-      "description": "Awareness of predators seems to spread like a contagion through gaze networks.",
-      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-28T14:00:34+00:00"
-    },
-    {
-      "title": "2026 was the year that AI changed security forever",
-      "description": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-28T13:00:38+00:00"
     },
     {
       "title": "Surprise sisters to epic journeys - five remarkable stories we heard this year",
@@ -376,14 +384,6 @@
       "source": "BBC Business",
       "category": "Business",
       "publishedAt": "2026-12-28T03:37:58+00:00"
-    },
-    {
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "description": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "publishedAt": "2026-12-27T19:16:26+00:00"
     }
   ]
 }
